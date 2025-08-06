@@ -1,176 +1,129 @@
-> # 🆕 Upgraded version is now available!
-> An upgraded and more modern version with full-stack monorepo, featuring an event-driven, highly scalable architecture using Node.js, React, Redis, MongoDB, and Docker is now available,
- check out [github.com/atulmy/fullstack-event-driven-architecture](https://github.com/atulmy/fullstack-event-driven-architecture)
+# Academic Institution Logo Design
 
+## Overview
+This is a prestigious and scholarly logo design for educational institutions, featuring traditional academic symbols and a sophisticated color palette. The logo is built using HTML and CSS, making it perfect for digital platforms and promotional materials.
 
-![Crate](https://raw.githubusercontent.com/atulmy/atulmy.github.io/master/images/crate/hero-with-link.png)
+## Design Features
 
-# Crate 👕👖📦
+### Academic Symbols
+- **Graduation Cap**: Positioned at the top center with a golden tassel
+- **Books**: Four colorful books representing different academic disciplines
+- **Laurel Wreaths**: Decorative elements on both sides symbolizing achievement and honor
 
-#### Get monthly subscription of trendy clothes and accessories.
-- **API** built with Node, GraphQL, Express, Sequelize (MySQL) and JWT Auth
-- **WebApp** built with React and Redux along with Server Side Rendering (SSR) / SEO friendly
-- **Mobile** (Android and iOS) Native App build with React Native
-- Written in ES6+ using Babel + Webpack
-- Designed using Adobe Experience Design. Preview it [here](https://xd.adobe.com/view/a662a49f-57e7-4ffd-91bd-080b150b0317/).
+### Color Palette
+- **Primary Navy** (#2c3e50): Main institutional color
+- **Secondary Navy** (#34495e): Supporting dark shade
+- **Light Gray** (#ecf0f1): Clean, professional background
+- **Gold Accent** (#f39c12): Prestigious highlight color
+- **Green Accent** (#27ae60): Academic growth and success
 
+### Typography
+- **Primary Font**: Times New Roman (serif) for traditional, scholarly appearance
+- **Hierarchy**: Clear typographic hierarchy with institution name, tagline, and motto
+- **Latin Motto**: "SAPIENTIA ET VIRTUS" (Wisdom and Virtue)
 
-## Features
-- Modular and easily scalable code structure
-- Emphasis on developer experience
-- UI components in separate folder which can be swapped for your favorite UI framework easily
-- Responsive UI for React Native to support Mobile and Tablet
-- GraphQL schema with associations
-- Database migration and data seeding
-- User authentication using JSON Web Tokens with GraphQL API
-- File upload feature with GraphQL
-- React storybook demonstrating UI components for web
-- Server side rendering
-- Multi-package setup and dev scripts for an automated dev experiance
+## Customization Guide
 
+### Changing Institution Name
+Replace "ACADEMIC EXCELLENCE UNIVERSITY" in the HTML with your institution's name:
 
-## Useful for
-- Developers with basic knowledge on React exploring advance React projects
-- Developers learning React Native
-- Exploring GraphQL
-- Scalable project structure and code
-- Starter application for Mobile and Web along with SSR
-- Multi-package scripts
-- Sample project with combination of all above
+```html
+<h1 class="institution-name">YOUR INSTITUTION NAME</h1>
+```
 
+### Updating Tagline
+Modify the tagline to reflect your institution's values:
 
-## Screenshots and GIFs
-Click on image to view fullscreen and zoom
+```html
+<p class="tagline">Your • Custom • Tagline</p>
+```
 
-### Desktop
-[IMAGE](https://github.com/atulmy/atulmy.github.io/blob/master/images/crate/desktop-all-with-link.png)
+### Changing Motto
+Replace the Latin motto with your institution's motto:
 
-![Crate Desktop](https://raw.githubusercontent.com/atulmy/atulmy.github.io/master/images/crate/desktop-all-with-link.png)
+```html
+<p class="motto">YOUR INSTITUTION MOTTO</p>
+```
 
-### Mobile
-[IMAGE](https://github.com/atulmy/atulmy.github.io/blob/master/images/crate/mobile-all-with-link.png) · [GIF](https://github.com/atulmy/atulmy.github.io/blob/master/images/crate/mobile.gif)
+### Color Customization
+Update the color variables in the CSS to match your institution's brand colors:
 
-![Crate Mobile](https://raw.githubusercontent.com/atulmy/atulmy.github.io/master/images/crate/mobile-all-with-link.png)
+```css
+/* Primary colors */
+.color-1 { background: #your-primary-color; }
+.color-2 { background: #your-secondary-color; }
+.color-3 { background: #your-light-color; }
+.color-4 { background: #your-accent-color; }
+.color-5 { background: #your-highlight-color; }
+```
 
-### Tablet
-[IMAGE](https://github.com/atulmy/atulmy.github.io/blob/master/images/crate/tablet-all-with-link.png) · [GIF](https://github.com/atulmy/atulmy.github.io/blob/master/images/crate/tablet.gif)
+## Technical Specifications
 
-![Crate Tablet](https://raw.githubusercontent.com/atulmy/atulmy.github.io/master/images/crate/tablet-all-with-link.png)
+### Responsive Design
+- Mobile-friendly with responsive breakpoints
+- Scales appropriately on different screen sizes
+- Maintains visual integrity across devices
 
+### File Structure
+```
+academic_logo.html    # Main logo file
+README.md            # This documentation
+```
 
-## Core Structure
-    code
-      ├── package.json
-      │
-      ├── api (api.example.com)
-      │   ├── public
-      │   ├── src
-      │   │   ├── config
-      │   │   ├── migrations
-      │   │   ├── modules
-      │   │   ├── seeders
-      │   │   ├── setup
-      │   │   └── index.js
-      │   │
-      │   └── package.json
-      │
-      ├── mobile (Android, iOS)
-      │   ├── assets
-      │   ├── src
-      │   │   ├── modules
-      │   │   ├── setup
-      │   │   ├── ui
-      │   │   └── index.js
-      │   │
-      │   └── package.json
-      │
-      ├── web (example.com)
-      │   ├── public
-      │   ├── src
-      │   │   ├── modules
-      │   │   ├── setup
-      │   │   ├── ui
-      │   │   └── index.js
-      │   ├── storybook
-      │   │
-      │   └── package.json
-      │
-      ├── .gitignore
-      └── README.md
+### Browser Compatibility
+- Modern browsers (Chrome, Firefox, Safari, Edge)
+- CSS3 features for gradients and transforms
+- Fallback support for older browsers
 
+## Usage Guidelines
 
-## Setup and Running
-- Prerequisites
-  - Node
-  - MySQL (or Postgres / Sqlite / MSSQL)
-- Clone repo `git clone git@github.com:atulmy/crate.git crate`
-- Switch to `code` directory `cd code`
-- Configurations
-  - Modify `/api/src/config/database.json` for database credentials
-  - Modify `/api/.env` for PORT (optional)
-  - Modify `/web/.env` for PORT / API URL (optional)
-  - Modify `/mobile/src/setup/config.json` for API URL (tip: use `ifconfig` to get your local IP address)
-- Setup
-  - API: Install packages and database setup (migrations and seed) `cd api` and `npm run setup`
-  - Webapp: Install packages `cd web` and `npm install`
-  - Mobile: 
-    1. Install packages `cd mobile` and `npm install`
-    2. Install iOS dependencies `cd mobile/ios` `pod install`
-- Development
-  - Run API `cd api` and `npm start`, browse GraphiQL at http://localhost:8000/
-  - Run Webapp `cd web` and `npm start`, browse webapp at http://localhost:3000/
-  - Run Mobile `cd mobile` and `npx react-native run-ios` for iOS and `npx react-native run-android` for Android
-- Production
-  - Run API `cd api` and `npm run start:prod`, creates an optimized build in `build` directory and runs the server
-  - Run Webapp `cd web` and `npm run start:prod`, creates an optimized build in `build` directory and runs the server
+### Digital Applications
+- Website headers and footers
+- Email signatures
+- Social media profiles
+- Digital presentations
+- Online course materials
 
-## Multi-package automation
-- New developers are advised to run through the above 'setup and running' process before reading further.
-- Optional multi-package automation for faster setup and easier dev environment initiation.
-- No need to cd to sub-folders unless working with mobile or running a production build.
-- Once Node, MySQL, repo clone and configuration are setup correctly
-    - Switch to `code` directory `cd code`
-    - Setup
-        - Setup API, Webapp and Mobile with a single command `npm run setup`
-    - Development
-        - Run API and Webapp `npm start`, browse GraphiQL at http://localhost:8000/ and Webapp at http://localhost:8000/
-        - Run API alone `npm start:api`, browse GraphiQL at http://localhost:8000/
-        - Run Webapp alone `npm start:web`, browse webapp at http://localhost:3000/
+### Print Applications
+- Letterheads
+- Business cards
+- Brochures and flyers
+- Certificates and diplomas
+- Promotional materials
 
-## Resources and Inspirations
-- ✍️ Opinionated project architecture for Full-Stack JavaScript Applications - [GitHub](https://github.com/atulmy/fullstack-javascript-architecture)
-- 🌈 Simple Fullstack GraphQL Application - [GitHub](https://github.com/atulmy/fullstack-graphql)
-- 🌐 Universal react application with server side rendering - [GitHub](https://github.com/atulmy/universal-react)
-- Container Components - [Medium Post](https://medium.com/@learnreact/container-components-c0e67432e005)
-- Zero to GraphQL in 30 Minutes - [YouTube](https://www.youtube.com/watch?v=UBGzsb2UkeY&list=PLkuiMQfg5DujhOSZ1A8kDl0hKV_ICTjp-)
-- Building a GraphQL Server [YouTube Playlist](https://www.youtube.com/playlist?list=PLillGF-RfqbYZty73_PHBqKRDnv7ikh68)
-- Universal JavaScript Web Applications with React by [Luciano Mammino](https://github.com/lmammino) - [YouTube](https://www.youtube.com/watch?v=0VEwRFP8WtI)
-- Building Youtube UI in React Native in 30 Mins - [YouTube](https://www.youtube.com/watch?v=LdKtugH-sb8)
-- Building Stellar Mobile UX With React Native - [YouTube](https://www.youtube.com/watch?v=ssXB9RMTpTs)
-- Free MySQL hosting https://remotemysql.com
+### Size Recommendations
+- **Web**: 200px × 200px (as designed)
+- **Print**: 300 DPI minimum for high-quality reproduction
+- **Social Media**: Square format (1:1 aspect ratio)
 
+## Design Principles
 
-## Why open source a project and not a boilerplate or framework?
-- While building a new project with Node, you can basically start scratch, adding libraries and tools as you go on building it further.
-- Comparing with any other languague, you usually start with a framework, for example, Laravel (PHP), Django (Python) or Ruby on Rails (Ruby) which includes a ton of features and codebase which you never end up using.
-- I've personally found, learning by going through a good project codebase step by step while building your own project helps in ease of understanding and remembering
+### Academic Tradition
+- Incorporates classical academic symbols
+- Uses traditional serif typography
+- Maintains formal, professional appearance
 
+### Modern Adaptability
+- Clean, scalable design
+- Digital-first approach
+- Responsive and accessible
 
-## Author
-- Atul Yadav - [GitHub](https://github.com/atulmy) · [Twitter](https://twitter.com/atulmy)
+### Brand Consistency
+- Cohesive color scheme
+- Balanced visual hierarchy
+- Memorable and distinctive
 
+## Installation
 
-## Contributors
-- Ebou Jobe - [GitHub](https://github.com/ebouJ)
-- Nenad Radovanovic - [GitHub](https://github.com/nrcloud) · [Twitter](https://twitter.com/publicshone)
-- Nicholas Drew - [GitHub](https://github.com/nickdrew)
-- Mateus Abdala - [GitHub](https://github.com/mateusabdala)
-- Hossein Nedaee - [GitHub](https://github.com/hosseinnedaee)
-- Mohammad Afzal - [GitHub](https://github.com/afzalex)
-- [YOUR NAME HERE] - Feel free to contribute to the codebase by resolving any open issues, refactoring, adding new features, writing test cases or any other way to make the project better and helpful to the community. Feel free to fork and send pull requests.
+1. Download the `academic_logo.html` file
+2. Open in any modern web browser
+3. Customize the content as needed
+4. Save and deploy to your web server
 
+## Support
 
-## License
-Copyright (c) 2018 Atul Yadav http://github.com/atulmy
+For customization assistance or technical support, refer to the HTML and CSS comments within the code for detailed explanations of each design element.
 
-The MIT License (http://www.opensource.org/licenses/mit-license.php)
+---
+
+*This logo design emphasizes the values of knowledge, achievement, and academic excellence while maintaining a professional and prestigious appearance suitable for educational institutions.*

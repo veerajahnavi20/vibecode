@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Institution Logo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', serif;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .logo-container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+        }
+
+        .logo {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            margin: 0 auto 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-circle {
+            width: 180px;
+            height: 180px;
+            border: 4px solid #2c3e50;
+            border-radius: 50%;
+            position: relative;
+            background: linear-gradient(135deg, #34495e 0%, #2c3e50 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .inner-circle {
+            width: 140px;
+            height: 140px;
+            border: 3px solid #ecf0f1;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #ecf0f1 0%, #bdc3c7 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .graduation-cap {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 40px;
+        }
+
+        .cap-base {
+            width: 60px;
+            height: 20px;
+            background: #2c3e50;
+            border-radius: 30px 30px 0 0;
+            position: relative;
+        }
+
+        .cap-top {
+            width: 40px;
+            height: 15px;
+            background: #34495e;
+            border-radius: 20px 20px 0 0;
+            position: absolute;
+            top: -15px;
+            left: 10px;
+        }
+
+        .tassel {
+            width: 2px;
+            height: 25px;
+            background: #f39c12;
+            position: absolute;
+            right: 5px;
+            top: -5px;
+        }
+
+        .tassel-end {
+            width: 8px;
+            height: 8px;
+            background: #f39c12;
+            border-radius: 50%;
+            position: absolute;
+            bottom: -4px;
+            left: -3px;
+        }
+
+        .books {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 2px;
+        }
+
+        .book {
+            width: 12px;
+            height: 20px;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            border-radius: 2px;
+            position: relative;
+        }
+
+        .book:nth-child(2) {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            height: 18px;
+        }
+
+        .book:nth-child(3) {
+            background: linear-gradient(135deg, #27ae60, #229954);
+            height: 22px;
+        }
+
+        .book:nth-child(4) {
+            background: linear-gradient(135deg, #f39c12, #e67e22);
+            height: 16px;
+        }
+
+        .laurel-left, .laurel-right {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 40px;
+            height: 60px;
+        }
+
+        .laurel-left {
+            left: -30px;
+        }
+
+        .laurel-right {
+            right: -30px;
+            transform: translateY(-50%) scaleX(-1);
+        }
+
+        .laurel-leaf {
+            width: 8px;
+            height: 15px;
+            background: linear-gradient(135deg, #27ae60, #229954);
+            border-radius: 0 8px 0 8px;
+            position: absolute;
+        }
+
+        .laurel-left .laurel-leaf:nth-child(1) { top: 0; left: 0; transform: rotate(-30deg); }
+        .laurel-left .laurel-leaf:nth-child(2) { top: 8px; left: 5px; transform: rotate(-15deg); }
+        .laurel-left .laurel-leaf:nth-child(3) { top: 16px; left: 10px; transform: rotate(0deg); }
+        .laurel-left .laurel-leaf:nth-child(4) { top: 24px; left: 15px; transform: rotate(15deg); }
+        .laurel-left .laurel-leaf:nth-child(5) { top: 32px; left: 20px; transform: rotate(30deg); }
+        .laurel-left .laurel-leaf:nth-child(6) { top: 40px; left: 25px; transform: rotate(45deg); }
+
+        .institution-name {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .tagline {
+            font-size: 1.1em;
+            color: #7f8c8d;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        .motto {
+            font-size: 0.9em;
+            color: #95a5a6;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .color-palette {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #ecf0f1;
+        }
+
+        .color-swatch {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: 2px solid white;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .color-1 { background: #2c3e50; }
+        .color-2 { background: #34495e; }
+        .color-3 { background: #ecf0f1; }
+        .color-4 { background: #f39c12; }
+        .color-5 { background: #27ae60; }
+
+        @media (max-width: 600px) {
+            .logo-container {
+                padding: 20px;
+            }
+            
+            .logo {
+                width: 150px;
+                height: 150px;
+            }
+            
+            .logo-circle {
+                width: 140px;
+                height: 140px;
+            }
+            
+            .inner-circle {
+                width: 110px;
+                height: 110px;
+            }
+            
+            .institution-name {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-container">
+        <div class="logo">
+            <div class="logo-circle">
+                <div class="inner-circle">
+                    <!-- Graduation Cap -->
+                    <div class="graduation-cap">
+                        <div class="cap-base">
+                            <div class="cap-top"></div>
+                            <div class="tassel">
+                                <div class="tassel-end"></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Books -->
+                    <div class="books">
+                        <div class="book"></div>
+                        <div class="book"></div>
+                        <div class="book"></div>
+                        <div class="book"></div>
+                    </div>
+                </div>
+                
+                <!-- Laurel Wreaths -->
+                <div class="laurel-left">
+                    <div class="laurel-leaf"></div>
+                    <div class="laurel-leaf"></div>
+                    <div class="laurel-leaf"></div>
+                    <div class="laurel-leaf"></div>
+                    <div class="laurel-leaf"></div>
+                    <div class="laurel-leaf"></div>
+                </div>
+                
+                <div class="laurel-right">
+                    <div class="laurel-leaf"></div>
+                    <div class="laurel-leaf"></div>
+                    <div class="laurel-leaf"></div>
+                    <div class="laurel-leaf"></div>
+                    <div class="laurel-leaf"></div>
+                    <div class="laurel-leaf"></div>
+                </div>
+            </div>
+        </div>
+        
+        <h1 class="institution-name">ACADEMIC EXCELLENCE UNIVERSITY</h1>
+        <p class="tagline">Knowledge • Achievement • Excellence</p>
+        <p class="motto">SAPIENTIA ET VIRTUS</p>
+        
+        <div class="color-palette">
+            <div class="color-swatch color-1" title="Primary Navy"></div>
+            <div class="color-swatch color-2" title="Secondary Navy"></div>
+            <div class="color-swatch color-3" title="Light Gray"></div>
+            <div class="color-swatch color-4" title="Gold Accent"></div>
+            <div class="color-swatch color-5" title="Green Accent"></div>
+        </div>
+    </div>
+</body>
+</html>
