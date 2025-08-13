@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleMono descMono" color="#0F172A">
+  <title id="titleMono">Company Name — Monochrome Mark</title>
+  <desc id="descMono">Monochrome version of the geometric tech mark using currentColor for strokes and fills.</desc>
+  <g>
+    <polygon points="218,128 173,206 83,206 38,128 83,50 173,50"
+      fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round"/>
+    <polygon points="206,128 166,196 90,196 50,128 90,60 166,60"
+      fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" opacity="0.45"/>
+    <polygon points="112,96 160,128 112,160"
+      fill="currentColor"/>
+    <circle cx="160" cy="128" r="6" fill="currentColor"/>
+  </g>
+</svg>
