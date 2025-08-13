@@ -1,21 +1,16 @@
-// Imports
-import { Server } from 'http'
-import Express from 'express'
+import React from 'react';
+import ReactDOM from 'react-dom';
+import App from './App';
 
-// App Imports
-import loadModules from './setup/server/load-modules'
-import loadRoutes from './setup/server/load-routes'
-import startServer from './setup/server/start-server'
+// Add Google Fonts
+const link = document.createElement('link');
+link.rel = 'stylesheet';
+link.href = 'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap';
+document.head.appendChild(link);
 
-// Create new server
-const app = new Express()
-const server = new Server(app)
-
-// Load modules
-loadModules(app)
-
-// Load routes
-loadRoutes(app)
-
-// Start Server
-startServer(server)
+ReactDOM.render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>,
+  document.getElementById('root')
+);
