@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="200" cy="100" r="90" fill="#FF6B9D" opacity="0.1"/>
+  
+  <!-- Main logo container -->
+  <g transform="translate(200, 100)">
+    
+    <!-- Paw print base -->
+    <g transform="translate(-60, 20)">
+      <!-- Main paw pad -->
+      <ellipse cx="0" cy="0" rx="25" ry="20" fill="#FF6B9D"/>
+      <!-- Toe pads -->
+      <circle cx="-20" cy="-15" r="8" fill="#FF6B9D"/>
+      <circle cx="20" cy="-15" r="8" fill="#FF6B9D"/>
+      <circle cx="-15" cy="-25" r="8" fill="#FF6B9D"/>
+      <circle cx="15" cy="-25" r="8" fill="#FF6B9D"/>
+    </g>
+    
+    <!-- Dog silhouette -->
+    <g transform="translate(20, -10)">
+      <!-- Dog body -->
+      <ellipse cx="0" cy="0" rx="30" ry="20" fill="#4ECDC4"/>
+      <!-- Dog head -->
+      <circle cx="0" cy="-25" r="18" fill="#4ECDC4"/>
+      <!-- Dog ears -->
+      <ellipse cx="-12" cy="-35" rx="8" ry="12" fill="#4ECDC4"/>
+      <ellipse cx="12" cy="-35" rx="8" ry="12" fill="#4ECDC4"/>
+      <!-- Dog nose -->
+      <ellipse cx="0" cy="-20" rx="3" ry="2" fill="#2C3E50"/>
+      <!-- Dog eyes -->
+      <circle cx="-6" cy="-28" r="2" fill="#2C3E50"/>
+      <circle cx="6" cy="-28" r="2" fill="#2C3E50"/>
+      <!-- Dog tail -->
+      <path d="M 25 0 Q 35 -10 30 -5 Q 25 0 25 0" fill="#4ECDC4"/>
+    </g>
+    
+    <!-- Cat silhouette -->
+    <g transform="translate(-20, -10)">
+      <!-- Cat body -->
+      <ellipse cx="0" cy="0" rx="25" ry="15" fill="#FFE66D"/>
+      <!-- Cat head -->
+      <circle cx="0" cy="-20" r="15" fill="#FFE66D"/>
+      <!-- Cat ears -->
+      <path d="M -8 -30 L -12 -40 L -4 -32 Z" fill="#FFE66D"/>
+      <path d="M 8 -30 L 12 -40 L 4 -32 Z" fill="#FFE66D"/>
+      <!-- Cat nose -->
+      <ellipse cx="0" cy="-15" rx="2" ry="1" fill="#2C3E50"/>
+      <!-- Cat eyes -->
+      <ellipse cx="-5" cy="-22" rx="2" ry="3" fill="#2C3E50"/>
+      <ellipse cx="5" cy="-22" rx="2" ry="3" fill="#2C3E50"/>
+      <!-- Cat tail -->
+      <path d="M -20 0 Q -30 -5 -25 5 Q -20 0 -20 0" fill="#FFE66D"/>
+    </g>
+    
+    <!-- Small decorative paw prints -->
+    <g transform="translate(-80, -60)">
+      <circle cx="0" cy="0" r="3" fill="#FF6B9D" opacity="0.7"/>
+      <circle cx="-6" cy="-4" r="2" fill="#FF6B9D" opacity="0.7"/>
+      <circle cx="6" cy="-4" r="2" fill="#FF6B9D" opacity="0.7"/>
+      <circle cx="-4" cy="-8" r="2" fill="#FF6B9D" opacity="0.7"/>
+      <circle cx="4" cy="-8" r="2" fill="#FF6B9D" opacity="0.7"/>
+    </g>
+    
+    <g transform="translate(80, -60)">
+      <circle cx="0" cy="0" r="3" fill="#4ECDC4" opacity="0.7"/>
+      <circle cx="-6" cy="-4" r="2" fill="#4ECDC4" opacity="0.7"/>
+      <circle cx="6" cy="-4" r="2" fill="#4ECDC4" opacity="0.7"/>
+      <circle cx="-4" cy="-8" r="2" fill="#4ECDC4" opacity="0.7"/>
+      <circle cx="4" cy="-8" r="2" fill="#4ECDC4" opacity="0.7"/>
+    </g>
+  </g>
+  
+  <!-- Store name text -->
+  <text x="200" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2C3E50">
+    Pawsome Pets
+  </text>
+  
+  <!-- Tagline -->
+  <text x="200" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#7F8C8D">
+    Where Every Pet is Family
+  </text>
+</svg>
