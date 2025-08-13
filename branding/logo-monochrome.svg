@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+	<title>Charming Bakery Logo - One Color</title>
+	<desc>A single-color badge logo variant optimized for stamps, embossing, and single-ink applications.</desc>
+	<defs>
+		<path id="topArc" d="M 120 400 A 280 280 0 0 1 680 400" />
+		<path id="bottomArc" d="M 680 400 A 280 280 0 0 1 120 400" />
+	</defs>
+	<style>
+		:root { color: #6B3E2B; }
+		.stroke { stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+		.fill { fill: currentColor; }
+		.ring1 { stroke-width: 18; }
+		.ring2 { stroke-width: 22; }
+		.icon { stroke-width: 10; fill: none; }
+		.name { font-family: "Pacifico", "Brush Script MT", "Segoe Script", "Georgia", serif; font-size: 56px; font-weight: 700; fill: currentColor; letter-spacing: 1px; }
+		.tag { font-family: "Georgia", "Times New Roman", serif; font-size: 22px; fill: currentColor; letter-spacing: 2px; }
+	</style>
+
+	<g>
+		<circle cx="400" cy="400" r="360" class="stroke ring1" fill="none" />
+		<circle cx="400" cy="400" r="315" class="stroke ring2" fill="none" />
+	</g>
+
+	<g aria-label="Croissant icon" class="stroke icon">
+		<path d="M 265 420 C 270 360, 330 310, 400 310 C 470 310, 530 360, 535 420 C 530 460, 470 505, 400 505 C 330 505, 270 460, 265 420 Z" />
+		<path d="M 280 420 C 285 380, 330 345, 370 340" />
+		<path d="M 400 335 C 430 345, 460 365, 475 400" />
+		<path d="M 520 420 C 510 380, 470 345, 430 340" />
+		<path d="M 355 270 C 350 255, 365 245, 360 230" />
+		<path d="M 400 255 C 395 240, 410 230, 405 215" />
+		<path d="M 445 270 C 440 255, 455 245, 450 230" />
+	</g>
+
+	<g aria-label="Text">
+		<text class="name">
+			<textPath href="#topArc" startOffset="50%" text-anchor="middle">Your Bakery Name</textPath>
+		</text>
+		<text class="tag">
+			<textPath href="#bottomArc" startOffset="50%" text-anchor="middle">Sourdough • Croissants • Pies</textPath>
+		</text>
+	</g>
+</svg>
