@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100%" height="100%" viewBox="0 0 700 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TEAM NAME primary stacked logo">
+  <title>TEAM NAME — Primary Stacked Logo</title>
+  <desc>Bold athletic shield crest with dynamic lightning bolt and ball seams, plus banner for TEAM NAME. Colors are editable via CSS variables.</desc>
+  <defs>
+    <style>
+      :root {
+        --primary: #0F2A56;  /* deep navy */
+        --secondary: #E11D48; /* crimson */
+        --accent: #FDB827;   /* gold */
+        --light: #FFFFFF;    /* white */
+        --dark: #0B0D12;     /* near-black */
+      }
+      .fill-primary { fill: var(--primary); }
+      .fill-secondary { fill: var(--secondary); }
+      .fill-accent { fill: var(--accent); }
+      .fill-light { fill: var(--light); }
+      .stroke-dark { stroke: var(--dark); }
+      .stroke-light { stroke: var(--light); }
+      .stroke-accent { stroke: var(--accent); }
+      .text { font-family: 'Oswald', 'Impact', 'Montserrat Black', system-ui, sans-serif; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; }
+    </style>
+    <linearGradient id="g-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--primary)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Shield base -->
+  <g id="shield">
+    <path d="M350 20 C 450 20, 540 60, 600 120 L 600 410 C 600 550, 500 650, 350 780 C 200 650, 100 550, 100 410 L 100 120 C 160 60, 250 20, 350 20 Z"
+          fill="url(#g-shield)" stroke="var(--dark)" stroke-width="12"/>
+    <path d="M350 20 C 450 20, 540 60, 600 120 L 600 410 C 600 550, 500 650, 350 780 C 200 650, 100 550, 100 410 L 100 120 C 160 60, 250 20, 350 20 Z"
+          fill="none" stroke="var(--accent)" stroke-width="10"
+          transform="translate(350,400) scale(0.94) translate(-350,-400)"/>
+  </g>
+
+  <!-- Athletic iconography -->
+  <g id="icon" transform="translate(0, 10)">
+    <!-- Generic ball seams -->
+    <circle cx="350" cy="390" r="120" fill="none" stroke="var(--light)" stroke-width="10" opacity="0.95"/>
+    <path d="M 290 285 A 130 160 0 0 0 290 495" fill="none" stroke="var(--light)" stroke-width="8" opacity="0.85"/>
+    <path d="M 410 285 A 130 160 0 0 1 410 495" fill="none" stroke="var(--light)" stroke-width="8" opacity="0.85"/>
+
+    <!-- Lightning bolt for energy/speed -->
+    <path d="M 360 250 L 300 360 L 360 360 L 320 520 L 450 350 L 380 350 L 410 250 Z"
+          fill="var(--accent)" stroke="var(--dark)" stroke-width="8"/>
+  </g>
+
+  <!-- Banner with team name -->
+  <g id="banner">
+    <rect x="130" y="530" width="440" height="112" rx="12" class="fill-primary" stroke="var(--dark)" stroke-width="10"/>
+    <path d="M130 586 L 80 560 L 130 534 Z" class="fill-primary" stroke="var(--dark)" stroke-width="10"/>
+    <path d="M570 586 L 620 560 L 570 534 Z" class="fill-primary" stroke="var(--dark)" stroke-width="10"/>
+    <rect x="150" y="548" width="400" height="76" rx="8" class="fill-secondary" opacity="0.25"/>
+    <text x="350" y="602" text-anchor="middle" class="text" font-size="64" fill="var(--light)">TEAM NAME</text>
+  </g>
+
+  <!-- Optional small tagline or established date -->
+  <g id="tagline">
+    <text x="350" y="740" text-anchor="middle" class="text" font-size="22" fill="var(--light)" opacity="0.8">EST. 2025</text>
+  </g>
+</svg>

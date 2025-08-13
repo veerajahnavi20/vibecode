@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100%" height="100%" viewBox="0 0 1100 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TEAM NAME horizontal logo">
+  <title>TEAM NAME — Horizontal Logo</title>
+  <desc>Left crest icon with shield and athletic elements, right bold wordmark. Colors are editable via CSS variables.</desc>
+  <defs>
+    <style>
+      :root {
+        --primary: #0F2A56;  /* deep navy */
+        --secondary: #E11D48; /* crimson */
+        --accent: #FDB827;   /* gold */
+        --light: #FFFFFF;    /* white */
+        --dark: #0B0D12;     /* near-black */
+      }
+      .fill-primary { fill: var(--primary); }
+      .fill-secondary { fill: var(--secondary); }
+      .fill-accent { fill: var(--accent); }
+      .fill-light { fill: var(--light); }
+      .stroke-dark { stroke: var(--dark); }
+      .text { font-family: 'Oswald', 'Impact', 'Montserrat Black', system-ui, sans-serif; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; }
+    </style>
+    <linearGradient id="g-shield-h" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="var(--secondary)"/>
+      <stop offset="100%" stop-color="var(--primary)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Crest icon (scaled) -->
+  <g id="crest" transform="translate(40,20) scale(0.45)">
+    <path d="M350 20 C 450 20, 540 60, 600 120 L 600 410 C 600 550, 500 650, 350 780 C 200 650, 100 550, 100 410 L 100 120 C 160 60, 250 20, 350 20 Z"
+          fill="url(#g-shield-h)" stroke="var(--dark)" stroke-width="26"/>
+    <path d="M350 20 C 450 20, 540 60, 600 120 L 600 410 C 600 550, 500 650, 350 780 C 200 650, 100 550, 100 410 L 100 120 C 160 60, 250 20, 350 20 Z"
+          fill="none" stroke="var(--accent)" stroke-width="22"
+          transform="translate(350,400) scale(0.94) translate(-350,-400)"/>
+    <g transform="translate(0,10)">
+      <circle cx="350" cy="390" r="120" fill="none" stroke="var(--light)" stroke-width="22" opacity="0.95"/>
+      <path d="M 290 285 A 130 160 0 0 0 290 495" fill="none" stroke="var(--light)" stroke-width="18" opacity="0.85"/>
+      <path d="M 410 285 A 130 160 0 0 1 410 495" fill="none" stroke="var(--light)" stroke-width="18" opacity="0.85"/>
+      <path d="M 360 250 L 300 360 L 360 360 L 320 520 L 450 350 L 380 350 L 410 250 Z"
+            fill="var(--accent)" stroke="var(--dark)" stroke-width="18"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <g id="wordmark">
+    <text x="370" y="170" class="text" font-size="120" fill="var(--primary)">TEAM NAME</text>
+    <rect x="370" y="195" width="700" height="10" class="fill-accent"/>
+    <text x="370" y="255" class="text" font-size="44" fill="var(--secondary)" opacity="0.9">ATHLETICS</text>
+  </g>
+</svg>
