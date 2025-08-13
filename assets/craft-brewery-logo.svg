@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 800 800" aria-labelledby="title desc" role="img">
+  <title id="title">Rustic Craft Brewery Logo (Editable)</title>
+  <desc id="desc">Circular rustic badge with crossed mash paddles, a central hops cone, barley sprigs, and a banner for the brewery name. Earthy tones suitable for labels and signage.</desc>
+
+  <defs>
+    <style>
+      .fill-cream { fill: #F5E9D4; }
+      .fill-tan { fill: #D9C2A0; }
+      .fill-brown { fill: #7A5C40; }
+      .fill-dark { fill: #3A2E22; }
+      .fill-green { fill: #557A46; }
+      .fill-green-dark { fill: #2E5E3A; }
+      .fill-green-light { fill: #8CAA6B; }
+
+      .stroke-dark { stroke: #3A2E22; }
+      .stroke-brown { stroke: #7A5C40; }
+      .stroke-green-dark { stroke: #2E5E3A; }
+
+      .stroke-std { stroke-width: 8; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+      .stroke-thick { stroke-width: 12; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+      .stroke-thin { stroke-width: 5; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+
+      .label-name { font-family: "Cormorant Garamond", "Cinzel", "Goudy Old Style", "Palatino", Georgia, serif; font-weight: 700; letter-spacing: 2px; }
+      .label-small { font-family: "Cormorant Garamond", "Cinzel", "Goudy Old Style", "Palatino", Georgia, serif; font-weight: 600; letter-spacing: 3px; }
+    </style>
+
+    <!-- Arc path for optional top text -->
+    <path id="text-arc-top" d="M120,360 A280,280 0 0,1 680,360" fill="none" />
+  </defs>
+
+  <!-- Background badge -->
+  <g id="badge">
+    <circle cx="400" cy="400" r="360" class="fill-cream stroke-dark stroke-thick" />
+    <circle cx="400" cy="400" r="320" class="fill-tan stroke-dark stroke-std" />
+    <!-- inner roped ring effect -->
+    <circle cx="400" cy="400" r="320" fill="none" class="stroke-brown stroke-thin" style="stroke-dasharray: 10 12;" />
+  </g>
+
+  <!-- Crossed tools (mash paddles) -->
+  <g id="tools" opacity="0.9">
+    <g transform="translate(400,400) rotate(-38)">
+      <!-- handle -->
+      <rect x="-12" y="-290" width="24" height="360" rx="12" class="fill-brown stroke-dark stroke-thin" />
+      <!-- paddle head -->
+      <path d="M-45,-290 h90 a26,26 0 0 1 26,26 v60 a26,26 0 0 1 -26,26 h-90 a26,26 0 0 1 -26,-26 v-60 a26,26 0 0 1 26,-26 z" class="fill-brown stroke-dark stroke-thin" />
+      <!-- slots -->
+      <rect x="-28" y="-260" width="18" height="50" rx="6" class="fill-cream" opacity="0.45" />
+      <rect x="10" y="-260" width="18" height="50" rx="6" class="fill-cream" opacity="0.45" />
+    </g>
+    <g transform="translate(400,400) rotate(38)">
+      <rect x="-12" y="-290" width="24" height="360" rx="12" class="fill-brown stroke-dark stroke-thin" />
+      <path d="M-45,-290 h90 a26,26 0 0 1 26,26 v60 a26,26 0 0 1 -26,26 h-90 a26,26 0 0 1 -26,-26 v-60 a26,26 0 0 1 26,-26 z" class="fill-brown stroke-dark stroke-thin" />
+      <rect x="-28" y="-260" width="18" height="50" rx="6" class="fill-cream" opacity="0.45" />
+      <rect x="10" y="-260" width="18" height="50" rx="6" class="fill-cream" opacity="0.45" />
+    </g>
+  </g>
+
+  <!-- Hops cone -->
+  <g id="hops" transform="translate(0,10)">
+    <!-- silhouette -->
+    <path d="M400 260 C 368 260, 342 284, 342 318 C 342 360, 364 392, 400 430 C 436 392, 458 360, 458 318 C 458 284, 432 260, 400 260 Z" class="fill-green-dark stroke-dark stroke-std" />
+    <!-- scales: top row -->
+    <path d="M370 315 C 380 300, 420 300, 430 315 C 420 325, 380 325, 370 315 Z" class="fill-green stroke-green-dark stroke-thin" />
+    <!-- mid rows -->
+    <path d="M355 340 C 372 328, 428 328, 445 340 C 430 354, 370 354, 355 340 Z" class="fill-green stroke-green-dark stroke-thin" />
+    <path d="M348 365 C 370 352, 430 352, 452 365 C 434 382, 366 382, 348 365 Z" class="fill-green stroke-green-dark stroke-thin" />
+    <!-- lower row -->
+    <path d="M345 392 C 370 380, 430 380, 455 392 C 434 410, 366 410, 345 392 Z" class="fill-green stroke-green-dark stroke-thin" />
+    <!-- highlight -->
+    <path d="M412 288 C 426 292, 438 306, 440 326" class="stroke-green-light stroke-thin" fill="none" />
+    <!-- stem -->
+    <path d="M400 250 C 400 235, 410 230, 420 230" class="stroke-green-dark stroke-thin" fill="none" />
+  </g>
+
+  <!-- Barley sprigs -->
+  <g id="barley" opacity="0.9">
+    <g transform="translate(200,445) rotate(-20)">
+      <path d="M0,0 C 60,-20 120,-25 180,-20" class="stroke-brown stroke-thin" fill="none" />
+      <g class="fill-tan stroke-brown stroke-thin">
+        <path d="M30,-8 l18,-10 l10,10 l-18,10 z" />
+        <path d="M60,-10 l18,-10 l10,10 l-18,10 z" />
+        <path d="M90,-10 l18,-10 l10,10 l-18,10 z" />
+        <path d="M120,-8 l18,-10 l10,10 l-18,10 z" />
+        <path d="M150,-6 l18,-10 l10,10 l-18,10 z" />
+      </g>
+    </g>
+    <g transform="translate(600,445) rotate(200)">
+      <path d="M0,0 C 60,-20 120,-25 180,-20" class="stroke-brown stroke-thin" fill="none" />
+      <g class="fill-tan stroke-brown stroke-thin">
+        <path d="M30,-8 l18,-10 l10,10 l-18,10 z" />
+        <path d="M60,-10 l18,-10 l10,10 l-18,10 z" />
+        <path d="M90,-10 l18,-10 l10,10 l-18,10 z" />
+        <path d="M120,-8 l18,-10 l10,10 l-18,10 z" />
+        <path d="M150,-6 l18,-10 l10,10 l-18,10 z" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Banner for brewery name -->
+  <g id="banner">
+    <!-- ribbon tails -->
+    <path d="M170,540 l70,-30 v60 z" class="fill-tan stroke-dark stroke-std" />
+    <path d="M630,540 l-70,-30 v60 z" class="fill-tan stroke-dark stroke-std" />
+    <!-- main banner -->
+    <rect x="210" y="510" width="380" height="100" rx="18" class="fill-cream stroke-dark stroke-thick" />
+    <rect x="220" y="520" width="360" height="80" rx="14" class="fill-tan stroke-dark stroke-std" />
+
+    <!-- brewery name (EDIT THIS TEXT) -->
+    <text id="breweryName" x="400" y="574" text-anchor="middle" class="label-name" font-size="36" fill="#3A2E22">BREWERY NAME</text>
+  </g>
+
+  <!-- Small label -->
+  <g id="established">
+    <text x="400" y="620" text-anchor="middle" class="label-small" font-size="16" fill="#3A2E22">EST. 2025 • HANDCRAFTED ALES</text>
+  </g>
+
+  <!-- Optional arc text example (hidden by default) -->
+  <!--
+  <text font-size="20" class="label-small" fill="#3A2E22" text-anchor="middle">
+    <textPath href="#text-arc-top" startOffset="50%">CRAFT BREWING CO.</textPath>
+  </text>
+  -->
+</svg>

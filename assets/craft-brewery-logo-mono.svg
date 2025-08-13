@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 800 800" aria-labelledby="title desc" role="img">
+  <title id="title">Craft Brewery Logo - Monochrome</title>
+  <desc id="desc">Monochrome variant of the rustic craft brewery badge, using currentColor for both fills and strokes.</desc>
+
+  <defs>
+    <style>
+      .ink { fill: currentColor; stroke: currentColor; }
+      .stroke-std { stroke-width: 8; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+      .stroke-thick { stroke-width: 12; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+      .stroke-thin { stroke-width: 5; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+      .label-name { font-family: "Cormorant Garamond", "Cinzel", "Goudy Old Style", "Palatino", Georgia, serif; font-weight: 800; letter-spacing: 2px; }
+      .label-small { font-family: "Cormorant Garamond", "Cinzel", "Goudy Old Style", "Palatino", Georgia, serif; font-weight: 600; letter-spacing: 3px; }
+    </style>
+  </defs>
+
+  <!-- Outer badge (outlined ring only for versatility) -->
+  <g id="badge">
+    <circle cx="400" cy="400" r="360" class="ink stroke-thick" fill="none" />
+    <circle cx="400" cy="400" r="320" class="ink stroke-std" fill="none" />
+    <circle cx="400" cy="400" r="320" class="ink stroke-thin" fill="none" style="stroke-dasharray: 10 12;" />
+  </g>
+
+  <!-- Crossed paddles -->
+  <g id="tools" opacity="1">
+    <g transform="translate(400,400) rotate(-38)">
+      <rect x="-12" y="-290" width="24" height="360" rx="12" class="ink stroke-thin" />
+      <path d="M-45,-290 h90 a26,26 0 0 1 26,26 v60 a26,26 0 0 1 -26,26 h-90 a26,26 0 0 1 -26,-26 v-60 a26,26 0 0 1 26,-26 z" class="ink stroke-thin" />
+      <rect x="-28" y="-260" width="18" height="50" rx="6" class="ink" opacity="0.15" />
+      <rect x="10" y="-260" width="18" height="50" rx="6" class="ink" opacity="0.15" />
+    </g>
+    <g transform="translate(400,400) rotate(38)">
+      <rect x="-12" y="-290" width="24" height="360" rx="12" class="ink stroke-thin" />
+      <path d="M-45,-290 h90 a26,26 0 0 1 26,26 v60 a26,26 0 0 1 -26,26 h-90 a26,26 0 0 1 -26,-26 v-60 a26,26 0 0 1 26,-26 z" class="ink stroke-thin" />
+      <rect x="-28" y="-260" width="18" height="50" rx="6" class="ink" opacity="0.15" />
+      <rect x="10" y="-260" width="18" height="50" rx="6" class="ink" opacity="0.15" />
+    </g>
+  </g>
+
+  <!-- Hops cone -->
+  <g id="hops" transform="translate(0,10)">
+    <path d="M400 260 C 368 260, 342 284, 342 318 C 342 360, 364 392, 400 430 C 436 392, 458 360, 458 318 C 458 284, 432 260, 400 260 Z" class="ink stroke-std" />
+    <path d="M370 315 C 380 300, 420 300, 430 315 C 420 325, 380 325, 370 315 Z" class="ink stroke-thin" />
+    <path d="M355 340 C 372 328, 428 328, 445 340 C 430 354, 370 354, 355 340 Z" class="ink stroke-thin" />
+    <path d="M348 365 C 370 352, 430 352, 452 365 C 434 382, 366 382, 348 365 Z" class="ink stroke-thin" />
+    <path d="M345 392 C 370 380, 430 380, 455 392 C 434 410, 366 410, 345 392 Z" class="ink stroke-thin" />
+    <path d="M400 250 C 400 235, 410 230, 420 230" class="ink stroke-thin" fill="none" />
+  </g>
+
+  <!-- Barley sprigs -->
+  <g id="barley" opacity="1">
+    <g transform="translate(200,445) rotate(-20)">
+      <path d="M0,0 C 60,-20 120,-25 180,-20" class="ink stroke-thin" fill="none" />
+      <g class="ink stroke-thin">
+        <path d="M30,-8 l18,-10 l10,10 l-18,10 z" />
+        <path d="M60,-10 l18,-10 l10,10 l-18,10 z" />
+        <path d="M90,-10 l18,-10 l10,10 l-18,10 z" />
+        <path d="M120,-8 l18,-10 l10,10 l-18,10 z" />
+        <path d="M150,-6 l18,-10 l10,10 l-18,10 z" />
+      </g>
+    </g>
+    <g transform="translate(600,445) rotate(200)">
+      <path d="M0,0 C 60,-20 120,-25 180,-20" class="ink stroke-thin" fill="none" />
+      <g class="ink stroke-thin">
+        <path d="M30,-8 l18,-10 l10,10 l-18,10 z" />
+        <path d="M60,-10 l18,-10 l10,10 l-18,10 z" />
+        <path d="M90,-10 l18,-10 l10,10 l-18,10 z" />
+        <path d="M120,-8 l18,-10 l10,10 l-18,10 z" />
+        <path d="M150,-6 l18,-10 l10,10 l-18,10 z" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Banner -->
+  <g id="banner">
+    <path d="M170,540 l70,-30 v60 z" class="ink stroke-std" />
+    <path d="M630,540 l-70,-30 v60 z" class="ink stroke-std" />
+    <rect x="210" y="510" width="380" height="100" rx="18" class="ink stroke-thick" fill="none" />
+    <rect x="220" y="520" width="360" height="80" rx="14" class="ink stroke-std" fill="none" />
+    <text id="breweryName" x="400" y="574" text-anchor="middle" class="label-name" font-size="36" fill="currentColor">BREWERY NAME</text>
+  </g>
+
+  <g id="established">
+    <text x="400" y="620" text-anchor="middle" class="label-small" font-size="16" fill="currentColor">EST. 2025 • HANDCRAFTED ALES</text>
+  </g>
+</svg>
