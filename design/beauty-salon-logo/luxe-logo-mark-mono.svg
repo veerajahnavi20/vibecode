@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Luxury Beauty Salon Mark Mono">
+  <title>Luxe Beauty Salon Mark (Mono)</title>
+  <defs>
+    <style>
+      .ink { fill: #111111; }
+      .stroke { stroke: #111111; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <circle cx="450" cy="450" r="220" class="stroke" />
+
+  <g transform="translate(450,450) rotate(-32)">
+    <rect x="-18" y="-150" width="36" height="66" rx="6" class="ink" />
+    <rect x="-12" y="-84" width="24" height="130" rx="4" class="ink" />
+    <path d="M -10 58 C -10 38 10 38 10 58 L 10 80 C 10 90 -10 90 -10 80 Z" class="ink" />
+  </g>
+
+  <g transform="translate(450,450) rotate(42)">
+    <path d="M -8 -170 L 8 -170 L 10 72 Q 0 84 -10 72 Z" class="ink" />
+    <rect x="-12" y="-46" width="24" height="18" rx="3" class="ink" />
+    <path d="M -30 -190 Q 0 -216 30 -190 L 18 -170 L -18 -170 Z" class="ink" />
+  </g>
+</svg>

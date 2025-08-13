@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Luxury Beauty Salon Logo">
+  <title>Luxe Beauty Salon Logo (Stacked)</title>
+  <!-- Replace SALON NAME and SERVICES with your details -->
+  <defs>
+    <style>
+      .ink { fill: #1A1A1A; }
+      .ink-stroke { stroke: #1A1A1A; }
+      .gold-stroke { stroke: #C9A265; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .gold-fill { fill: #C9A265; }
+      .soft { fill: #2B2B2B; }
+      .serif {
+        font-family: 'Playfair Display', 'Cormorant Garamond', 'Bodoni Moda', Didot, Georgia, 'Times New Roman', serif;
+        letter-spacing: 0.08em;
+      }
+      .services {
+        font-family: 'Cormorant Garamond', 'Playfair Display', Didot, Georgia, 'Times New Roman', serif;
+        letter-spacing: 0.2em;
+      }
+    </style>
+  </defs>
+
+  <!-- SALON NAME -->
+  <text x="450" y="160" text-anchor="middle" class="serif ink" style="font-size:72px; font-weight:600;">SALON NAME</text>
+
+  <!-- Emblem -->
+  <g transform="translate(0,0)">
+    <!-- Outer ring -->
+    <circle cx="450" cy="420" r="180" class="gold-stroke" />
+
+    <!-- Lipstick (diagonal) -->
+    <g transform="translate(450,420) rotate(-32)">
+      <!-- cap -->
+      <rect x="-18" y="-130" width="36" height="58" rx="6" class="gold-fill" />
+      <!-- tube -->
+      <rect x="-12" y="-72" width="24" height="110" rx="4" class="ink" />
+      <!-- bullet -->
+      <path d="M -10 38 C -10 18 10 18 10 38 L 10 60 C 10 70 -10 70 -10 60 Z" class="gold-fill" />
+    </g>
+
+    <!-- Makeup brush (crossing) -->
+    <g transform="translate(450,420) rotate(42)">
+      <!-- handle -->
+      <path d="M -8 -150 L 8 -150 L 10 60 Q 0 72 -10 60 Z" class="ink" />
+      <!-- ferrule -->
+      <rect x="-12" y="-40" width="24" height="18" rx="3" class="gold-fill" />
+      <!-- bristles -->
+      <path d="M -30 -170 Q 0 -196 30 -170 L 18 -150 L -18 -150 Z" class="soft" />
+    </g>
+
+    <!-- Sparkle accent -->
+    <g transform="translate(590,280)">
+      <path d="M0 10 L10 0 L20 10 L10 20 Z" class="gold-fill" />
+    </g>
+  </g>
+
+  <!-- SERVICES / TAGLINE -->
+  <text x="450" y="720" text-anchor="middle" class="services soft" style="font-size:22px; font-weight:500;">SERVICES</text>
+</svg>
