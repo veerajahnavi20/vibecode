@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Playful Mascot Logo (Stacked)</title>
+  <desc id="desc">A whimsical teddy-bear mascot with toy blocks and a friendly beanie hat, above a rounded, friendly wordmark. Store name is editable via the storeName tspan.</desc>
+  <defs>
+    <linearGradient id="beanieStripe" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="50%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#111827" flood-opacity="0.2"/>
+    </filter>
+    <style>
+      .stroke-dark { stroke: #1F2937; stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+      .fill-bear { fill: #F2C48D; }
+      .fill-bear-inner { fill: #F5D9AB; }
+      .fill-cheek { fill: #F79AC0; }
+      .fill-eye { fill: #1F2937; }
+      .fill-accent-blue { fill: #3B82F6; }
+      .fill-accent-yellow { fill: #F59E0B; }
+      .fill-accent-red { fill: #EF4444; }
+      .fill-accent-green { fill: #10B981; }
+      .fill-outline { fill: none; }
+      .wordmark { font-family: 'Fredoka One', 'Baloo 2', 'Poppins', 'Arial Rounded MT Bold', Arial, sans-serif; font-weight: 700; letter-spacing: 1.5px; }
+      .label { font-family: 'Poppins', Arial, sans-serif; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Mascot Group -->
+  <g id="mascot" transform="translate(0, 30)" filter="url(#softShadow)">
+    <!-- Head -->
+    <circle cx="600" cy="430" r="140" class="fill-bear stroke-dark"/>
+    <!-- Ears -->
+    <circle cx="510" cy="320" r="48" class="fill-bear stroke-dark"/>
+    <circle cx="690" cy="320" r="48" class="fill-bear stroke-dark"/>
+    <circle cx="510" cy="325" r="28" class="fill-bear-inner stroke-dark"/>
+    <circle cx="690" cy="325" r="28" class="fill-bear-inner stroke-dark"/>
+
+    <!-- Beanie Hat -->
+    <path d="M520,310 C560,260 640,260 680,310 Q600,300 520,310 Z" fill="url(#beanieStripe)" class="stroke-dark"/>
+    <line x1="600" y1="262" x2="600" y2="286" class="stroke-dark"/>
+    <ellipse cx="600" cy="248" rx="14" ry="7" class="fill-accent-yellow stroke-dark"/>
+    <path d="M586,240 Q600,252 614,240" class="stroke-dark fill-outline"/>
+
+    <!-- Face -->
+    <ellipse cx="600" cy="445" rx="78" ry="58" class="fill-bear-inner stroke-dark"/>
+    <ellipse cx="600" cy="430" rx="20" ry="14" class="fill-eye"/>
+    <path d="M580,470 Q600,490 620,470" class="stroke-dark fill-outline"/>
+    <circle cx="560" cy="440" r="8" class="fill-eye"/>
+    <circle cx="640" cy="440" r="8" class="fill-eye"/>
+    <circle cx="560" cy="470" r="10" class="fill-cheek"/>
+    <circle cx="640" cy="470" r="10" class="fill-cheek"/>
+
+    <!-- Body (small, peeking) -->
+    <ellipse cx="600" cy="580" rx="90" ry="60" class="fill-bear-inner stroke-dark"/>
+    <ellipse cx="540" cy="560" rx="26" ry="18" class="fill-bear stroke-dark"/>
+    <ellipse cx="660" cy="560" rx="26" ry="18" class="fill-bear stroke-dark"/>
+
+    <!-- Toy Blocks -->
+    <g id="blocks" transform="translate(0, 0)">
+      <rect x="730" y="520" rx="16" ry="16" width="88" height="88" class="fill-accent-blue stroke-dark"/>
+      <text x="774" y="580" text-anchor="middle" font-size="54" fill="#FFFFFF" class="label">A</text>
+
+      <rect x="818" y="458" rx="16" ry="16" width="88" height="88" class="fill-accent-yellow stroke-dark"/>
+      <text x="862" y="518" text-anchor="middle" font-size="54" fill="#1F2937" class="label">B</text>
+
+      <rect x="642" y="468" rx="16" ry="16" width="88" height="88" class="fill-accent-red stroke-dark"/>
+      <text x="686" y="528" text-anchor="middle" font-size="54" fill="#FFFFFF" class="label">C</text>
+    </g>
+
+    <!-- Confetti stars/dots -->
+    <circle cx="470" cy="350" r="6" class="fill-accent-green"/>
+    <circle cx="720" cy="360" r="6" class="fill-accent-blue"/>
+    <circle cx="530" cy="290" r="5" class="fill-accent-red"/>
+    <circle cx="675" cy="285" r="5" class="fill-accent-yellow"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g id="wordmark">
+    <text x="600" y="990" text-anchor="middle" font-size="120" fill="#2563EB" class="wordmark">
+      <tspan id="storeName">Your Store Name</tspan>
+    </text>
+    <text x="600" y="1050" text-anchor="middle" font-size="36" fill="#6B7280" class="label">toys • games • giggles</text>
+  </g>
+</svg>
