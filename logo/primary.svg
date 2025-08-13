@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" role="img" aria-label="Gym logo - horizontal">
+	<defs>
+		<linearGradient id="pulseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+			<stop offset="0%" stop-color="#FF0055"/>
+			<stop offset="100%" stop-color="#FF8E00"/>
+		</linearGradient>
+		<mask id="bellMask">
+			<!-- Mask background -->
+			<rect x="0" y="0" width="320" height="360" fill="black"/>
+			<!-- Kettlebell union (white = visible) -->
+			<g fill="white" transform="translate(50,20)">
+				<circle cx="160" cy="210" r="120"/>
+				<rect x="100" y="70" width="120" height="70" rx="35"/>
+				<rect x="130" y="130" width="60" height="40"/>
+			</g>
+			<!-- Bolt cutout (black = knocked out) -->
+			<path d="M185 140 L265 165 L225 240 L285 240 L205 350 L235 260 L170 260 Z" fill="black"/>
+		</mask>
+	</defs>
+
+	<!-- Icon with gradient fill and bolt cutout -->
+	<g id="icon" transform="translate(0,0)">
+		<rect x="0" y="0" width="320" height="360" fill="url(#pulseGradient)" mask="url(#bellMask)"/>
+	</g>
+
+	<!-- Wordmark (editable) -->
+	<g id="wordmark" transform="translate(360,0)">
+		<text x="0" y="250" fill="#0F172A" font-family="Anton, 'Bebas Neue', Oswald, Impact, 'Arial Black', sans-serif" font-size="180" font-weight="900" letter-spacing="4" transform="skewX(-8)" data-company="COMPANY NAME">COMPANY NAME</text>
+	</g>
+</svg>
