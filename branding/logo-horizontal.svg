@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="400" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg" version="1.1" aria-labelledby="title desc" role="img">
+  <title>Organic brand horizontal logo — replace [BRAND NAME]</title>
+  <desc>Hand-drawn rustic horizontal lockup with leaf icon in earthy tones. Text is editable.</desc>
+
+  <defs>
+    <style>
+      .leaf-fill { fill: #2f6b3d; }
+      .leaf-stroke { stroke: #254d2f; stroke-width: 5; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .mark-stroke { stroke: #8b5e3c; stroke-width: 8; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .text { fill: #2f2b24; font-family: 'Cormorant Garamond', 'Georgia', 'Times New Roman', serif; font-weight: 600; letter-spacing: 1px; }
+      .script { font-family: 'Pacifico', 'Brush Script MT', 'Segoe Script', cursive; }
+    </style>
+
+    <filter id="roughen-2" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.009" numOctaves="1" seed="5" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+
+  <!-- Leaf emblem -->
+  <g transform="translate(140,200)" filter="url(#roughen-2)">
+    <path class="leaf-fill" d="M -20 -40 C 20 -70, 80 -70, 120 -40 C 80 -15, 20 -15, -20 -40 Z"/>
+    <path class="leaf-stroke" d="M -10 -38 C 25 -58, 75 -58, 110 -38"/>
+    <path class="leaf-stroke" d="M 20 -30 C 40 -25, 60 -18, 85 -10"/>
+
+    <g transform="rotate(170)">
+      <path class="leaf-fill" d="M -20 -40 C 20 -70, 80 -70, 120 -40 C 80 -15, 20 -15, -20 -40 Z"/>
+      <path class="leaf-stroke" d="M -10 -38 C 25 -58, 75 -58, 110 -38"/>
+      <path class="leaf-stroke" d="M 20 -30 C 40 -25, 60 -18, 85 -10"/>
+    </g>
+
+    <path class="mark-stroke" d="M -50 60 C 10 40, 90 40, 150 60"/>
+  </g>
+
+  <!-- Editable brand name -->
+  <text x="320" y="225" class="text" font-size="96">[BRAND NAME]</text>
+  <path d="M 320 245 C 520 270, 760 265, 1020 250" stroke="#8b5e3c" stroke-width="6" fill="none" stroke-linecap="round" filter="url(#roughen-2)"/>
+</svg>

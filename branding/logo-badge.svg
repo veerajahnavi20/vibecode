@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg" version="1.1" aria-labelledby="title desc" role="img">
+  <title>Organic brand badge logo — replace [BRAND NAME]</title>
+  <desc>Hand-drawn rustic badge with leaf motifs in earthy tones. Text is editable.</desc>
+
+  <defs>
+    <style>
+      .border { stroke: #8b5e3c; stroke-width: 10; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .inner-border { stroke: #8b5e3c; stroke-width: 6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .leaf-fill { fill: #2f6b3d; }
+      .leaf-stroke { stroke: #254d2f; stroke-width: 6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .accent { fill: #8a9a5b; }
+      .text { fill: #2f2b24; font-family: 'Cormorant Garamond', 'Georgia', 'Times New Roman', serif; font-weight: 600; letter-spacing: 1px; }
+      .script { font-family: 'Pacifico', 'Brush Script MT', 'Segoe Script', cursive; }
+    </style>
+
+    <filter id="roughen-1" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.008" numOctaves="1" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+
+  <!-- Badge border -->
+  <g filter="url(#roughen-1)">
+    <circle class="border" cx="400" cy="400" r="355"/>
+    <circle class="inner-border" cx="400" cy="400" r="300"/>
+  </g>
+
+  <!-- Leaf cluster (top-left to bottom-right) -->
+  <g transform="translate(400,360) rotate(-20)" filter="url(#roughen-1)">
+    <path class="leaf-fill" d="M 0 0 C 60 -40, 140 -40, 210 0 C 140 38, 60 38, 0 0 Z"/>
+    <path class="leaf-stroke" d="M 10 0 C 70 -28, 140 -28, 200 0"/>
+    <path class="leaf-stroke" d="M 60 -8 C 90 -5, 110 0, 140 10"/>
+    <path class="leaf-stroke" d="M 50 10 C 85 12, 120 20, 160 28"/>
+  </g>
+
+  <!-- Leaf cluster (bottom-right to top-left, mirrored) -->
+  <g transform="translate(400,360) rotate(160)" filter="url(#roughen-1)">
+    <path class="leaf-fill" d="M 0 0 C 60 -40, 140 -40, 210 0 C 140 38, 60 38, 0 0 Z"/>
+    <path class="leaf-stroke" d="M 10 0 C 70 -28, 140 -28, 200 0"/>
+    <path class="leaf-stroke" d="M 60 -8 C 90 -5, 110 0, 140 10"/>
+    <path class="leaf-stroke" d="M 50 10 C 85 12, 120 20, 160 28"/>
+  </g>
+
+  <!-- Editable brand name -->
+  <text x="400" y="470" text-anchor="middle" class="text" font-size="86">[BRAND NAME]</text>
+</svg>
