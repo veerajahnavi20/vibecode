@@ -12,6 +12,9 @@ const GridCell = (props) => {
     justifyRight,
     justifyCenter,
     gutter,
+    small,
+    medium,
+    large,
     ...others
   } = props
 
@@ -29,6 +32,31 @@ const GridCell = (props) => {
           ${ justifyRight ? 'justify-content: flex-end;' : '' }
           ${ justifyCenter ? 'justify-content: center;' : '' }
           ${ gutter ? 'padding-left: 1em;' : 'padding-left: 0;' }
+          
+          /* Responsive breakpoints */
+          ${ small ? `flex-basis: ${small};` : '' }
+          ${ medium ? `flex-basis: ${medium};` : '' }
+          ${ large ? `flex-basis: ${large};` : '' }
+        }
+        
+        /* Mobile-first responsive design */
+        @media (max-width: 768px) {
+          div {
+            flex-basis: 100% !important;
+            margin-bottom: 1em;
+          }
+        }
+        
+        @media (min-width: 769px) and (max-width: 1024px) {
+          div {
+            ${ medium ? `flex-basis: ${medium} !important;` : 'flex-basis: 50% !important;' }
+          }
+        }
+        
+        @media (min-width: 1025px) {
+          div {
+            ${ large ? `flex-basis: ${large} !important;` : '' }
+          }
         }
       `}</style>
     </div>
@@ -42,7 +70,10 @@ GridCell.propTypes = {
   alignCenter: PropTypes.bool,
   justifyRight: PropTypes.bool,
   justifyCenter: PropTypes.bool,
-  gutter: PropTypes.bool
+  gutter: PropTypes.bool,
+  small: PropTypes.string,
+  medium: PropTypes.string,
+  large: PropTypes.string
 }
 GridCell.defaultProps = {
   alignTop: false,
