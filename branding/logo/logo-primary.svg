@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+  <title id="title">Compassionate Non-Profit Logo - Primary</title>
+  <desc id="desc">Primary logotype with unity symbol and wordmark for [Organization Name] focused on [Cause or Mission].</desc>
+  <!-- Palette: Navy #1F3A5F, Teal #2CB1A6, Sky #5AB9EA, Sunshine #F6C46B, Mint #A7F3D0, Neutral #111827 -->
+
+  <!-- Symbol mark on the left -->
+  <g id="logo-mark" transform="translate(140,160)">
+    <!-- Community ring (unity) -->
+    <g id="community-ring" fill="#5AB9EA">
+      <circle cx="88" cy="0" r="6"/>
+      <circle cx="76.2" cy="44" r="5.5"/>
+      <circle cx="44" cy="76.2" r="5.5"/>
+      <circle cx="0" cy="88" r="6"/>
+      <circle cx="-44" cy="76.2" r="5.5"/>
+      <circle cx="-76.2" cy="44" r="5.5"/>
+      <circle cx="-88" cy="0" r="6"/>
+      <circle cx="-76.2" cy="-44" r="5.5"/>
+      <circle cx="-44" cy="-76.2" r="5.5"/>
+      <circle cx="0" cy="-88" r="6"/>
+      <circle cx="44" cy="-76.2" r="5.5"/>
+      <circle cx="76.2" cy="-44" r="5.5"/>
+    </g>
+
+    <!-- Supporting hands (care) -->
+    <path d="M -64 28 Q 0 52 64 28" fill="none" stroke="#F6C46B" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- Heart (hope) -->
+    <path d="M 0 -28 C -25 -50 -55 -20 0 30 C 55 -20 25 -50 0 -28 Z" fill="#2CB1A6" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+
+  <!-- Wordmark on the right -->
+  <g id="wordmark">
+    <text x="320" y="150" fill="#1F3A5F" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="0.5" data-name="organization-name">[Organization Name]</text>
+    <text x="320" y="205" fill="#5AB9EA" font-family="Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="500" data-name="tagline">Together for [Cause or Mission]</text>
+  </g>
+</svg>
