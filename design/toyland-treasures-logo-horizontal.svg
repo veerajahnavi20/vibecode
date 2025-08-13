@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="500" height="150" viewBox="0 0 500 150" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background with rounded corners -->
+  <rect x="10" y="10" width="480" height="130" rx="20" fill="#FFE5F1" stroke="#FF69B4" stroke-width="3"/>
+  
+  <!-- Main mascot character - friendly teddy bear -->
+  <!-- Bear body -->
+  <ellipse cx="120" cy="90" rx="35" ry="28" fill="#8B4513"/>
+  
+  <!-- Bear head -->
+  <circle cx="120" cy="65" r="28" fill="#8B4513"/>
+  
+  <!-- Bear ears -->
+  <circle cx="100" cy="45" r="10" fill="#8B4513"/>
+  <circle cx="140" cy="45" r="10" fill="#8B4513"/>
+  <circle cx="100" cy="45" r="6" fill="#D2691E"/>
+  <circle cx="140" cy="45" r="6" fill="#D2691E"/>
+  
+  <!-- Bear face -->
+  <circle cx="110" cy="60" r="3" fill="#000"/>
+  <circle cx="130" cy="60" r="3" fill="#000"/>
+  <ellipse cx="120" cy="70" rx="5" ry="2.5" fill="#FF69B4"/>
+  <circle cx="120" cy="67" r="1.5" fill="#000"/>
+  
+  <!-- Bear arms -->
+  <ellipse cx="95" cy="85" rx="6" ry="12" fill="#8B4513"/>
+  <ellipse cx="145" cy="85" rx="6" ry="12" fill="#8B4513"/>
+  
+  <!-- Bear legs -->
+  <ellipse cx="110" cy="115" rx="8" ry="12" fill="#8B4513"/>
+  <ellipse cx="130" cy="115" rx="8" ry="12" fill="#8B4513"/>
+  
+  <!-- Toy blocks scattered around -->
+  <!-- Red block -->
+  <rect x="180" y="70" width="20" height="20" fill="#FF6B6B" stroke="#FF4757" stroke-width="1.5"/>
+  <text x="190" y="82" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">A</text>
+  
+  <!-- Blue block -->
+  <rect x="210" y="70" width="20" height="20" fill="#4ECDC4" stroke="#45B7AA" stroke-width="1.5"/>
+  <text x="220" y="82" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">B</text>
+  
+  <!-- Yellow block -->
+  <rect x="240" y="70" width="20" height="20" fill="#FFE66D" stroke="#FFD93D" stroke-width="1.5"/>
+  <text x="250" y="82" font-family="Arial, sans-serif" font-size="10" fill="#8B4513" text-anchor="middle">C</text>
+  
+  <!-- Green block -->
+  <rect x="270" y="70" width="20" height="20" fill="#95E1D3" stroke="#81C784" stroke-width="1.5"/>
+  <text x="280" y="82" font-family="Arial, sans-serif" font-size="10" fill="white" text-anchor="middle">D</text>
+  
+  <!-- Purple block -->
+  <rect x="300" y="70" width="20" height="20" fill="#A8E6CF" stroke="#81C784" stroke-width="1.5"/>
+  <text x="310" y="82" font-family="Arial, sans-serif" font-size="10" fill="#2E7D32" text-anchor="middle">E</text>
+  
+  <!-- Decorative elements -->
+  <!-- Stars -->
+  <polygon points="40,40 44,48 52,48 46,54 48,62 40,58 32,62 34,54 28,48 36,48" fill="#FFD700"/>
+  <polygon points="460,40 464,48 472,48 466,54 468,62 460,58 452,62 454,54 448,48 456,48" fill="#FF69B4"/>
+  
+  <!-- Balloons -->
+  <circle cx="350" cy="50" r="12" fill="#FF6B6B"/>
+  <line x1="350" y1="62" x2="350" y2="75" stroke="#8B4513" stroke-width="1.5"/>
+  
+  <circle cx="380" cy="50" r="12" fill="#4ECDC4"/>
+  <line x1="380" y1="62" x2="380" y2="75" stroke="#8B4513" stroke-width="1.5"/>
+  
+  <!-- Store name -->
+  <text x="250" y="110" font-family="Comic Sans MS, cursive" font-size="28" fill="#FF69B4" text-anchor="middle" font-weight="bold">Toyland Treasures</text>
+  
+  <!-- Tagline -->
+  <text x="250" y="125" font-family="Comic Sans MS, cursive" font-size="14" fill="#8B4513" text-anchor="middle">Where Magic Happens!</text>
+</svg>
