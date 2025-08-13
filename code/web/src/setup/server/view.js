@@ -35,6 +35,9 @@ const index = (APP_URL, NODE_ENV, helmet = null, appHtml = '', styles = '', init
     <!-- CSS - Common -->
     <link href="${ APP_URL }/css/common.css" rel="stylesheet" />
     
+    <!-- CSS - Responsive -->
+    <link href="${ APP_URL }/css/responsive.css" rel="stylesheet" />
+    
     <!-- CSS - Generated -->
     ${ styles }
 </head>
