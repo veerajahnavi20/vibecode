@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Compassionate Non-Profit Logo - Symbol</title>
+  <desc id="desc">Symbol-only mark with unity ring, supportive hands, and heart for [Organization Name] focused on [Cause or Mission].</desc>
+  <!-- Palette: Navy #1F3A5F, Teal #2CB1A6, Sky #5AB9EA, Sunshine #F6C46B, Mint #A7F3D0, Neutral #111827 -->
+
+  <g id="logo-mark" transform="translate(160,160)">
+    <g id="community-ring" fill="#5AB9EA">
+      <circle cx="88" cy="0" r="6"/>
+      <circle cx="76.2" cy="44" r="5.5"/>
+      <circle cx="44" cy="76.2" r="5.5"/>
+      <circle cx="0" cy="88" r="6"/>
+      <circle cx="-44" cy="76.2" r="5.5"/>
+      <circle cx="-76.2" cy="44" r="5.5"/>
+      <circle cx="-88" cy="0" r="6"/>
+      <circle cx="-76.2" cy="-44" r="5.5"/>
+      <circle cx="-44" cy="-76.2" r="5.5"/>
+      <circle cx="0" cy="-88" r="6"/>
+      <circle cx="44" cy="-76.2" r="5.5"/>
+      <circle cx="76.2" cy="-44" r="5.5"/>
+    </g>
+    <path d="M -64 28 Q 0 52 64 28" fill="none" stroke="#F6C46B" stroke-width="12" stroke-linecap="round"/>
+    <path d="M 0 -28 C -25 -50 -55 -20 0 30 C 55 -20 25 -50 0 -28 Z" fill="#2CB1A6" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+</svg>
