@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Agency Logo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f8f9fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .logo-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .logo {
+            position: relative;
+            width: 300px;
+            height: 120px;
+            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 20px 40px rgba(44, 62, 80, 0.15);
+            overflow: hidden;
+        }
+
+        .logo::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, transparent 30%, rgba(255, 255, 255, 0.1) 50%, transparent 70%);
+            animation: shimmer 3s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { transform: translateX(-100%); }
+            50% { transform: translateX(100%); }
+        }
+
+        .house-icon {
+            position: relative;
+            width: 60px;
+            height: 60px;
+            margin-right: 20px;
+        }
+
+        .house-roof {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 25px solid transparent;
+            border-right: 25px solid transparent;
+            border-bottom: 20px solid #ecf0f1;
+        }
+
+        .house-body {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 35px;
+            background: #ecf0f1;
+            border-radius: 4px 4px 0 0;
+        }
+
+        .house-door {
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 12px;
+            height: 15px;
+            background: #34495e;
+            border-radius: 2px 2px 0 0;
+        }
+
+        .house-window {
+            position: absolute;
+            top: 8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 8px;
+            height: 8px;
+            background: #3498db;
+            border-radius: 50%;
+        }
+
+        .text-content {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .company-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: #ecf0f1;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .tagline {
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 300;
+            color: #bdc3c7;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .logo-variants {
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .logo-variant {
+            padding: 1.5rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .logo-variant h3 {
+            font-family: 'Inter', sans-serif;
+            font-size: 14px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .logo-light {
+            background: white;
+            border: 2px solid #ecf0f1;
+        }
+
+        .logo-light .company-name {
+            color: #2c3e50;
+        }
+
+        .logo-light .tagline {
+            color: #7f8c8d;
+        }
+
+        .logo-light .house-roof,
+        .logo-light .house-body {
+            border-bottom-color: #2c3e50;
+            background: #2c3e50;
+        }
+
+        .logo-light .house-door {
+            background: #ecf0f1;
+        }
+
+        .logo-light .house-window {
+            background: #3498db;
+        }
+
+        .logo-minimal {
+            background: transparent;
+            border: 2px solid #2c3e50;
+        }
+
+        .logo-minimal .company-name {
+            color: #2c3e50;
+        }
+
+        .logo-minimal .tagline {
+            color: #7f8c8d;
+        }
+
+        .logo-minimal .house-roof,
+        .logo-minimal .house-body {
+            border-bottom-color: #2c3e50;
+            background: #2c3e50;
+        }
+
+        .logo-minimal .house-door {
+            background: #ecf0f1;
+        }
+
+        .logo-minimal .house-window {
+            background: #3498db;
+        }
+
+        .color-palette {
+            display: flex;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .color-swatch {
+            width: 60px;
+            height: 60px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 12px;
+            font-weight: 600;
+            text-align: center;
+        }
+
+        .color-primary { background: #2c3e50; }
+        .color-secondary { background: #34495e; }
+        .color-accent { background: #3498db; }
+        .color-light { background: #ecf0f1; color: #2c3e50; }
+        .color-gray { background: #7f8c8d; }
+
+        .specifications {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            margin-top: 2rem;
+            max-width: 600px;
+        }
+
+        .specifications h2 {
+            font-family: 'Playfair Display', serif;
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .specifications ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .specifications li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #ecf0f1;
+            font-size: 14px;
+            color: #34495e;
+        }
+
+        .specifications li:last-child {
+            border-bottom: none;
+        }
+    </style>
+    <script src="logo-customizer.js"></script>
+</head>
+<body>
+    <div class="logo-container">
+        <h1 style="font-family: 'Playfair Display', serif; color: #2c3e50; margin-bottom: 2rem; text-align: center;">
+            Real Estate Agency Logo Design
+        </h1>
+        
+        <!-- Customization Controls -->
+        <div style="background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); margin-bottom: 2rem; max-width: 600px;">
+            <h3 style="font-family: 'Inter', sans-serif; color: #2c3e50; margin-bottom: 1rem;">Customize Your Logo</h3>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap; align-items: center;">
+                <div>
+                    <label style="display: block; font-size: 12px; color: #7f8c8d; margin-bottom: 4px;">Company Name:</label>
+                    <input type="text" id="companyName" value="Prestige Properties" style="padding: 8px; border: 1px solid #ecf0f1; border-radius: 4px; font-family: 'Inter', sans-serif;">
+                </div>
+                <div>
+                    <label style="display: block; font-size: 12px; color: #7f8c8d; margin-bottom: 4px;">Tagline:</label>
+                    <input type="text" id="tagline" value="Excellence in Real Estate" style="padding: 8px; border: 1px solid #ecf0f1; border-radius: 4px; font-family: 'Inter', sans-serif;">
+                </div>
+                <div>
+                    <label style="display: block; font-size: 12px; color: #7f8c8d; margin-bottom: 4px;">Color Scheme:</label>
+                    <select id="colorScheme" style="padding: 8px; border: 1px solid #ecf0f1; border-radius: 4px; font-family: 'Inter', sans-serif;">
+                        <option value="classic">Classic</option>
+                        <option value="luxury">Luxury</option>
+                        <option value="modern">Modern</option>
+                        <option value="coastal">Coastal</option>
+                    </select>
+                </div>
+                <button onclick="updateLogo()" style="padding: 8px 16px; background: #3498db; color: white; border: none; border-radius: 4px; cursor: pointer; font-family: 'Inter', sans-serif;">Update Logo</button>
+            </div>
+        </div>
+        
+        <!-- Primary Logo -->
+        <div class="logo">
+            <div class="house-icon">
+                <div class="house-roof"></div>
+                <div class="house-body"></div>
+                <div class="house-door"></div>
+                <div class="house-window"></div>
+            </div>
+            <div class="text-content">
+                <div class="company-name">Prestige Properties</div>
+                <div class="tagline">Excellence in Real Estate</div>
+            </div>
+        </div>
+
+        <!-- Logo Variants -->
+        <div class="logo-variants">
+            <div class="logo-variant">
+                <h3>Light Version</h3>
+                <div class="logo logo-light">
+                    <div class="house-icon">
+                        <div class="house-roof"></div>
+                        <div class="house-body"></div>
+                        <div class="house-door"></div>
+                        <div class="house-window"></div>
+                    </div>
+                    <div class="text-content">
+                        <div class="company-name">Prestige Properties</div>
+                        <div class="tagline">Excellence in Real Estate</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="logo-variant">
+                <h3>Minimal Version</h3>
+                <div class="logo logo-minimal">
+                    <div class="house-icon">
+                        <div class="house-roof"></div>
+                        <div class="house-body"></div>
+                        <div class="house-door"></div>
+                        <div class="house-window"></div>
+                    </div>
+                    <div class="text-content">
+                        <div class="company-name">Prestige Properties</div>
+                        <div class="tagline">Excellence in Real Estate</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Color Palette -->
+        <div class="color-palette">
+            <div class="color-swatch color-primary">Primary<br>#2c3e50</div>
+            <div class="color-swatch color-secondary">Secondary<br>#34495e</div>
+            <div class="color-swatch color-accent">Accent<br>#3498db</div>
+            <div class="color-swatch color-light">Light<br>#ecf0f1</div>
+            <div class="color-swatch color-gray">Gray<br>#7f8c8d</div>
+        </div>
+
+        <!-- Specifications -->
+        <div class="specifications">
+            <h2>Design Specifications</h2>
+            <ul>
+                <li><strong>Typography:</strong> Playfair Display (serif) for company name, Inter (sans-serif) for tagline</li>
+                <li><strong>Color Scheme:</strong> Sophisticated navy blue and gray palette with blue accent</li>
+                <li><strong>Architectural Elements:</strong> Clean house icon with modern geometric shapes</li>
+                <li><strong>Layout:</strong> Horizontal composition ideal for business cards and signage</li>
+                <li><strong>Scalability:</strong> Vector-based design that maintains quality at all sizes</li>
+                <li><strong>Versatility:</strong> Multiple color variants for different applications</li>
+                <li><strong>Professional Appeal:</strong> Conveys trust, expertise, and sophistication</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function updateLogo() {
+            const companyName = document.getElementById('companyName').value;
+            const tagline = document.getElementById('tagline').value;
+            const colorScheme = document.getElementById('colorScheme').value;
+            
+            if (window.logoCustomizer) {
+                window.logoCustomizer.updateText(companyName, tagline);
+                window.logoCustomizer.applyPreset(colorScheme);
+            }
+        }
+    </script>
+</body>
+</html>
