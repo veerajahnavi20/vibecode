@@ -1,0 +1,30 @@
+<svg viewBox="0 0 900 1000" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc" role="img">
+  <title>Art Gallery Stacked Logo</title>
+  <desc>Stacked emblem with frame-and-brush motif above wordmark</desc>
+  <defs>
+    <style><![CDATA[
+      .text-primary {
+        font-family: "Cormorant Garamond", "Playfair Display", "Times New Roman", serif;
+        font-weight: 600;
+        letter-spacing: 0.04em;
+      }
+      .text-sub {
+        font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+        font-weight: 400;
+        letter-spacing: 0.24em;
+      }
+    ]]></style>
+  </defs>
+
+  <rect width="900" height="1000" fill="#FAF7F2"/>
+
+  <g transform="translate(450,330)">
+    <rect x="-140" y="-140" width="280" height="280" rx="12" fill="none" stroke="#C9A227" stroke-width="3"/>
+    <path d="M -120 60 C -80 -80, 60 -20, 28 8 C 6 28, -40 10, -70 68" fill="none" stroke="#3B2645" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="-46" cy="-34" r="7" fill="#3B2645"/>
+  </g>
+
+  <g text-anchor="middle">
+    <text x="450" y="720" fill="#1F1F1F" font-size="96" class="text-primary">Gallery Name</text>
+  </g>
+</svg>

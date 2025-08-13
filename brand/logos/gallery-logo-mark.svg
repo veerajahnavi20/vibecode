@@ -1,0 +1,12 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc" role="img">
+  <title>Art Gallery Mark</title>
+  <desc>Abstract frame-and-brush emblem</desc>
+
+  <rect width="600" height="600" fill="#FAF7F2"/>
+
+  <g transform="translate(300,300)">
+    <rect x="-180" y="-180" width="360" height="360" rx="16" fill="none" stroke="#C9A227" stroke-width="4"/>
+    <path d="M -156 90 C -110 -120, 140 -30, 92 10 C 44 46, -34 12, -86 108" fill="none" stroke="#3B2645" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="-66" cy="-70" r="9" fill="#3B2645"/>
+  </g>
+</svg>
