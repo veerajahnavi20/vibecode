@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="640" height="160" viewBox="0 0 640 160" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleHorizontal descHorizontal">
+  <title id="titleHorizontal">Company Name — Horizontal Logo</title>
+  <desc id="descHorizontal">Minimal geometric tech logo with cool blue gradient mark and clean wordmark.</desc>
+  <defs>
+    <linearGradient id="gradientBlue" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(16,16) scale(0.5)">
+    <polygon points="218,128 173,206 83,206 38,128 83,50 173,50"
+      fill="none" stroke="url(#gradientBlue)" stroke-width="12" stroke-linejoin="round"/>
+    <polygon points="206,128 166,196 90,196 50,128 90,60 166,60"
+      fill="none" stroke="url(#gradientBlue)" stroke-width="4" stroke-linejoin="round" opacity="0.6"/>
+    <polygon points="112,96 160,128 112,160"
+      fill="url(#gradientBlue)"/>
+    <circle cx="160" cy="128" r="6" fill="#1E40AF" opacity="0.9"/>
+  </g>
+  <g>
+    <text x="192" y="98" fill="#0F172A" font-family="-apple-system, system-ui, 'Segoe UI', Inter, Roboto, Helvetica, Arial, 'Noto Sans', 'Liberation Sans', sans-serif" font-size="44" font-weight="700" letter-spacing="0.5">
+      Company Name
+    </text>
+  </g>
+</svg>
