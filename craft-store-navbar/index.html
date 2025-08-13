@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Craft & Create — DIY Supplies</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+	<header class="site-header" role="banner">
+		<div class="header-inner">
+			<a class="brand" href="#" aria-label="Craft & Create home">
+				<img src="logo.svg" alt="Craft & Create" class="brand-logo" />
+			</a>
+			<button class="nav-toggle" aria-controls="primary-nav" aria-expanded="false">
+				<span class="sr-only">Menu</span>
+				<span class="bar"></span>
+				<span class="bar"></span>
+				<span class="bar"></span>
+			</button>
+			<nav class="primary-nav" id="primary-nav" aria-label="Primary">
+				<ul class="nav-list">
+					<li class="nav-item has-mega">
+						<button class="nav-link" aria-expanded="false" aria-controls="mega-shop">Shop</button>
+						<div class="mega" id="mega-shop" role="group" aria-label="Shop">
+							<div class="mega-col">
+								<h3>By Category</h3>
+								<ul>
+									<li><a href="#">Yarn & Fiber</a></li>
+									<li><a href="#">Paper & Stationery</a></li>
+									<li><a href="#">Beads & Jewelry</a></li>
+									<li><a href="#">Paints & Brushes</a></li>
+									<li><a href="#">Tools & Kits</a></li>
+								</ul>
+							</div>
+							<div class="mega-col">
+								<h3>By Project</h3>
+								<ul>
+									<li><a href="#">Knitting</a></li>
+									<li><a href="#">Scrapbooking</a></li>
+									<li><a href="#">Candle Making</a></li>
+									<li><a href="#">Painting</a></li>
+									<li><a href="#">Kids Crafts</a></li>
+								</ul>
+							</div>
+							<div class="mega-col highlight">
+								<h3>Featured</h3>
+								<ul>
+									<li><a href="#">New Arrivals</a></li>
+									<li><a href="#">Bestsellers</a></li>
+									<li><a href="#">Bundles & Kits</a></li>
+									<li><a href="#">On Sale</a></li>
+								</ul>
+							</div>
+						</div>
+					</li>
+					<li class="nav-item"><a class="nav-link" href="#">Projects</a></li>
+					<li class="nav-item"><a class="nav-link" href="#">Tutorials</a></li>
+					<li class="nav-item"><a class="nav-link" href="#">Inspiration</a></li>
+				</ul>
+			</nav>
+			<div class="header-actions">
+				<label class="search" aria-label="Search products">
+					<span class="sr-only" id="search-label">Search</span>
+					<input type="search" aria-labelledby="search-label" placeholder="Search yarn, kits, tools…" />
+				</label>
+				<a href="#" class="icon-link" aria-label="Account">
+					<span class="icon">👤</span>
+				</a>
+				<a href="#" class="icon-link" aria-label="Cart">
+					<span class="icon">🧺</span>
+					<span class="badge" aria-label="3 items in cart">3</span>
+				</a>
+			</div>
+		</div>
+	</header>
+	<main id="main" tabindex="-1">
+		<section class="hero">
+			<h1>Create something beautiful today</h1>
+			<p>Curated supplies, step‑by‑step guides, and bundles for every DIY level.</p>
+			<a href="#" class="cta">Explore kits</a>
+		</section>
+		<section class="content">
+			<h2>Popular categories</h2>
+			<ul class="card-grid">
+				<li class="card"><a href="#">Knitting</a></li>
+				<li class="card"><a href="#">Scrapbooking</a></li>
+				<li class="card"><a href="#">Painting</a></li>
+				<li class="card"><a href="#">Kids Crafts</a></li>
+			</ul>
+		</section>
+	</main>
+	<script src="script.js"></script>
+</body>
+</html>
