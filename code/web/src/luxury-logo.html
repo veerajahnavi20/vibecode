@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Fashion Brand Logo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+            font-family: 'Cormorant Garamond', serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .logo-container {
+            position: relative;
+            width: 400px;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 8px;
+            backdrop-filter: blur(10px);
+            box-shadow: 
+                0 20px 40px rgba(0, 0, 0, 0.3),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+        }
+
+        .logo-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+            animation: shimmer 3s ease-in-out infinite;
+        }
+
+        .logo-container::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+            animation: shimmer 3s ease-in-out infinite reverse;
+        }
+
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #d4af37;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 2;
+        }
+
+        .brand-name::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: -20px;
+            right: -20px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #d4af37, transparent);
+            transform: translateY(-50%);
+            z-index: -1;
+        }
+
+        .tagline {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.1rem;
+            font-weight: 300;
+            color: #b8860b;
+            font-style: italic;
+            letter-spacing: 0.1em;
+            text-align: center;
+            margin-top: 0.5rem;
+            opacity: 0.9;
+        }
+
+        .ornament {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            border: 1px solid #d4af37;
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 1;
+        }
+
+        .ornament.left {
+            left: -30px;
+            border-right: none;
+            border-bottom: none;
+        }
+
+        .ornament.right {
+            right: -30px;
+            border-left: none;
+            border-top: none;
+        }
+
+        .ornament::before {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: #d4af37;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .ornament.left::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 1px;
+            background: #d4af37;
+            top: 50%;
+            right: -10px;
+            transform: translateY(-50%);
+        }
+
+        .ornament.right::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 1px;
+            background: #d4af37;
+            top: 50%;
+            left: -10px;
+            transform: translateY(-50%);
+        }
+
+        .gold-particles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .particle {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: #d4af37;
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .particle:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .particle:nth-child(2) { left: 20%; animation-delay: 1s; }
+        .particle:nth-child(3) { left: 30%; animation-delay: 2s; }
+        .particle:nth-child(4) { left: 40%; animation-delay: 3s; }
+        .particle:nth-child(5) { left: 50%; animation-delay: 4s; }
+        .particle:nth-child(6) { left: 60%; animation-delay: 5s; }
+        .particle:nth-child(7) { left: 70%; animation-delay: 0.5s; }
+        .particle:nth-child(8) { left: 80%; animation-delay: 1.5s; }
+        .particle:nth-child(9) { left: 90%; animation-delay: 2.5s; }
+
+        @keyframes shimmer {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        @keyframes float {
+            0%, 100% { 
+                transform: translateY(0px) scale(1);
+                opacity: 0.3;
+            }
+            50% { 
+                transform: translateY(-20px) scale(1.2);
+                opacity: 1;
+            }
+        }
+
+        .logo-variants {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .variant-btn {
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            color: #d4af37;
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .variant-btn:hover {
+            background: rgba(212, 175, 55, 0.2);
+            border-color: #d4af37;
+        }
+
+        .variant-btn.active {
+            background: rgba(212, 175, 55, 0.3);
+            border-color: #d4af37;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .logo-container {
+                width: 300px;
+                height: 150px;
+            }
+            
+            .brand-name {
+                font-size: 2rem;
+            }
+            
+            .tagline {
+                font-size: 1rem;
+            }
+            
+            .ornament {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .ornament.left {
+                left: -20px;
+            }
+            
+            .ornament.right {
+                right: -20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-variants">
+        <button class="variant-btn active" onclick="changeBrand('ELEGANCE')">Elegance</button>
+        <button class="variant-btn" onclick="changeBrand('AURELIA')">Aurelia</button>
+        <button class="variant-btn" onclick="changeBrand('SERAPHINE')">Seraphine</button>
+        <button class="variant-btn" onclick="changeBrand('CUSTOM')">Custom</button>
+    </div>
+
+    <div class="logo-container">
+        <div class="gold-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+        
+        <div class="ornament left"></div>
+        <div class="ornament right"></div>
+        
+        <h1 class="brand-name" id="brandName">ELEGANCE</h1>
+        <p class="tagline" id="tagline">Haute Couture & Luxury</p>
+    </div>
+
+    <script>
+        const brandVariants = {
+            'ELEGANCE': {
+                name: 'ELEGANCE',
+                tagline: 'Haute Couture & Luxury'
+            },
+            'AURELIA': {
+                name: 'AURELIA',
+                tagline: 'Timeless Sophistication'
+            },
+            'SERAPHINE': {
+                name: 'SERAPHINE',
+                tagline: 'Artistry in Fashion'
+            },
+            'CUSTOM': {
+                name: 'CUSTOM',
+                tagline: 'Your Brand Here'
+            }
+        };
+
+        function changeBrand(brandKey) {
+            const brandName = document.getElementById('brandName');
+            const tagline = document.getElementById('tagline');
+            const buttons = document.querySelectorAll('.variant-btn');
+            
+            // Update active button
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            // Update brand content
+            const brand = brandVariants[brandKey];
+            brandName.textContent = brand.name;
+            tagline.textContent = brand.tagline;
+            
+            // Add subtle animation
+            brandName.style.transform = 'scale(1.05)';
+            tagline.style.transform = 'scale(1.05)';
+            
+            setTimeout(() => {
+                brandName.style.transform = 'scale(1)';
+                tagline.style.transform = 'scale(1)';
+            }, 200);
+        }
+
+        // Add interactive particle effect
+        document.addEventListener('mousemove', (e) => {
+            const particles = document.querySelectorAll('.particle');
+            const mouseX = e.clientX / window.innerWidth;
+            const mouseY = e.clientY / window.innerHeight;
+            
+            particles.forEach((particle, index) => {
+                const speed = (index + 1) * 0.5;
+                const x = (mouseX - 0.5) * speed;
+                const y = (mouseY - 0.5) * speed;
+                
+                particle.style.transform = `translate(${x}px, ${y}px)`;
+            });
+        });
+
+        // Add subtle logo hover effect
+        const logoContainer = document.querySelector('.logo-container');
+        logoContainer.addEventListener('mouseenter', () => {
+            logoContainer.style.transform = 'scale(1.02)';
+            logoContainer.style.borderColor = 'rgba(212, 175, 55, 0.6)';
+        });
+        
+        logoContainer.addEventListener('mouseleave', () => {
+            logoContainer.style.transform = 'scale(1)';
+            logoContainer.style.borderColor = 'rgba(212, 175, 55, 0.3)';
+        });
+    </script>
+</body>
+</html>
