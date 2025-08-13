@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title>Adventurous Travel Logo - Horizontal</title>
+  <desc>A bold adventure travel logo featuring a compass, mountains, and a river in a vibrant color scheme. The company name text is editable.</desc>
+  <defs>
+    <linearGradient id="grad-primary" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#2D9CDB"/>
+    </linearGradient>
+    <linearGradient id="grad-mountain" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E8074"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="grad-accent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF6A3D"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <style>
+      :root {
+        --color-primary: #14B8A6;
+        --color-secondary: #2D9CDB;
+        --color-accent: #FF6A3D;
+        --color-dark: #0B1521;
+        --color-light: #FFFFFF;
+      }
+      text {
+        font-family: "Montserrat", "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      }
+    </style>
+  </defs>
+
+  <g id="mark" transform="translate(40,40)">
+    <circle cx="160" cy="160" r="140" fill="none" stroke="url(#grad-primary)" stroke-width="12" vector-effect="non-scaling-stroke"/>
+
+    <path d="M160 -6 L146 38 L174 38 Z" fill="url(#grad-accent)"/>
+    <path d="M326 160 L282 146 L282 174 Z" fill="url(#grad-accent)"/>
+    <path d="M160 326 L146 282 L174 282 Z" fill="url(#grad-accent)"/>
+    <path d="M-6 160 L38 146 L38 174 Z" fill="url(#grad-accent)"/>
+
+    <polygon points="60,220 148,110 160,95 172,110 240,190 214,176 184,197 155,168 110,220" fill="url(#grad-mountain)"/>
+
+    <circle cx="210" cy="110" r="22" fill="url(#grad-accent)" opacity="0.95"/>
+
+    <path d="M95 240 C140 225 160 260 200 245 C232 233 258 260 238 295 C222 323 182 338 152 324 C126 312 116 288 122 268" fill="none" stroke="url(#grad-primary)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+
+  <g id="lockup" transform="translate(400,110)">
+    <text id="companyName" x="0" y="0" fill="var(--color-dark)" font-size="64" font-weight="800" letter-spacing="1.5">YOUR COMPANY NAME</text>
+    <rect x="0" y="18" width="8" height="64" fill="url(#grad-accent)" opacity="0.85"/>
+    <text id="tagline" x="0" y="72" fill="var(--color-secondary)" font-size="28" font-weight="600" letter-spacing="4" style="text-transform: uppercase;">Adventure Travel</text>
+  </g>
+</svg>
