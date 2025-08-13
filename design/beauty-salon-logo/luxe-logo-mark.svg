@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-label="Luxury Beauty Salon Mark">
+  <title>Luxe Beauty Salon Mark</title>
+  <defs>
+    <style>
+      .ink { fill: #1A1A1A; }
+      .gold-stroke { stroke: #C9A265; stroke-width: 3; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .gold-fill { fill: #C9A265; }
+      .soft { fill: #2B2B2B; }
+    </style>
+  </defs>
+
+  <circle cx="450" cy="450" r="220" class="gold-stroke" />
+
+  <g transform="translate(450,450) rotate(-32)">
+    <rect x="-18" y="-150" width="36" height="66" rx="6" class="gold-fill" />
+    <rect x="-12" y="-84" width="24" height="130" rx="4" class="ink" />
+    <path d="M -10 58 C -10 38 10 38 10 58 L 10 80 C 10 90 -10 90 -10 80 Z" class="gold-fill" />
+  </g>
+
+  <g transform="translate(450,450) rotate(42)">
+    <path d="M -8 -170 L 8 -170 L 10 72 Q 0 84 -10 72 Z" class="ink" />
+    <rect x="-12" y="-46" width="24" height="18" rx="3" class="gold-fill" />
+    <path d="M -30 -190 Q 0 -216 30 -190 L 18 -170 L -18 -170 Z" class="soft" />
+  </g>
+
+  <g transform="translate(620,300)">
+    <path d="M0 12 L12 0 L24 12 L12 24 Z" class="gold-fill" />
+  </g>
+</svg>
