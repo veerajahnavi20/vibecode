@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉLÉGANCE Beauty Salon - Logo Showcase</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .showcase-section {
+            padding: 40px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .showcase-section:last-child {
+            border-bottom: none;
+        }
+        
+        .section-title {
+            font-size: 1.8em;
+            color: #2C1810;
+            margin-bottom: 30px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #D4AF37, #B8860B);
+            border-radius: 2px;
+        }
+        
+        .logo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .logo-item {
+            background: #fafafa;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .logo-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .logo-item h3 {
+            color: #2C1810;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+        
+        .logo-item p {
+            color: #666;
+            font-size: 0.9em;
+            line-height: 1.5;
+        }
+        
+        .logo-display {
+            margin: 20px 0;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .logo-display img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .mockup-section {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .mockup {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .mockup-title {
+            font-weight: bold;
+            color: #2C1810;
+            margin-bottom: 15px;
+        }
+        
+        .business-card {
+            width: 350px;
+            height: 200px;
+            background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+            border-radius: 10px;
+            padding: 20px;
+            color: white;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .business-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+        }
+        
+        .business-card h3 {
+            font-size: 1.5em;
+            margin-bottom: 5px;
+        }
+        
+        .business-card p {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+        
+        .color-palette {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+        
+        .color-swatch {
+            text-align: center;
+        }
+        
+        .color-box {
+            width: 80px;
+            height: 80px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .color-name {
+            font-weight: bold;
+            color: #2C1810;
+        }
+        
+        .color-hex {
+            font-size: 0.8em;
+            color: #666;
+        }
+        
+        .footer {
+            background: #2C1810;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+        
+        .footer p {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>ÉLÉGANCE Beauty Salon</h1>
+            <p>Professional Logo Design & Brand Identity</p>
+        </div>
+        
+        <div class="showcase-section">
+            <h2 class="section-title">Logo Variations</h2>
+            <div class="logo-grid">
+                <div class="logo-item">
+                    <h3>Full Color Logo</h3>
+                    <p>Perfect for digital applications, websites, and high-quality print materials</p>
+                    <div class="logo-display">
+                        <img src="beauty-salon-logo.svg" alt="ÉLÉGANCE Full Color Logo">
+                    </div>
+                </div>
+                
+                <div class="logo-item">
+                    <h3>Simplified Version</h3>
+                    <p>Ideal for smaller applications, mobile devices, and social media</p>
+                    <div class="logo-display">
+                        <img src="beauty-salon-logo-simple.svg" alt="ÉLÉGANCE Simplified Logo">
+                    </div>
+                </div>
+                
+                <div class="logo-item">
+                    <h3>Monochrome Version</h3>
+                    <p>Perfect for single-color printing, embroidery, and stamps</p>
+                    <div class="logo-display">
+                        <img src="beauty-salon-logo-monochrome.svg" alt="ÉLÉGANCE Monochrome Logo">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="showcase-section">
+            <h2 class="section-title">Color Palette</h2>
+            <div class="color-palette">
+                <div class="color-swatch">
+                    <div class="color-box" style="background: linear-gradient(135deg, #D4AF37, #B8860B);"></div>
+                    <div class="color-name">Gold Gradient</div>
+                    <div class="color-hex">#D4AF37 - #B8860B</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #2C1810;"></div>
+                    <div class="color-name">Deep Brown</div>
+                    <div class="color-hex">#2C1810</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #DC143C;"></div>
+                    <div class="color-name">Crimson Red</div>
+                    <div class="color-hex">#DC143C</div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-box" style="background: #8B4513;"></div>
+                    <div class="color-name">Saddle Brown</div>
+                    <div class="color-hex">#8B4513</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="showcase-section">
+            <h2 class="section-title">Application Mockups</h2>
+            <div class="mockup-section">
+                <div class="mockup">
+                    <div class="mockup-title">Business Card</div>
+                    <div class="business-card">
+                        <h3>ÉLÉGANCE</h3>
+                        <p>Beauty Salon & Spa</p>
+                        <p style="margin-top: 20px;">123 Luxury Lane</p>
+                        <p>Beauty District, BD 12345</p>
+                        <p style="margin-top: 10px;">(555) 123-4567</p>
+                    </div>
+                </div>
+                
+                <div class="mockup">
+                    <div class="mockup-title">Salon Signage</div>
+                    <div style="background: #2C1810; color: white; padding: 30px; border-radius: 10px; text-align: center;">
+                        <h2 style="color: #D4AF37; margin-bottom: 10px;">ÉLÉGANCE</h2>
+                        <p style="opacity: 0.9;">Beauty Salon & Spa</p>
+                        <p style="font-size: 0.9em; margin-top: 10px; opacity: 0.7;">Open Daily 9AM-8PM</p>
+                    </div>
+                </div>
+                
+                <div class="mockup">
+                    <div class="mockup-title">Product Packaging</div>
+                    <div style="background: linear-gradient(135deg, #f8f9fa, #e9ecef); padding: 25px; border-radius: 10px; border: 2px solid #D4AF37;">
+                        <div style="text-align: center;">
+                            <h3 style="color: #2C1810; margin-bottom: 5px;">ÉLÉGANCE</h3>
+                            <p style="color: #8B4513; font-size: 0.9em;">Premium Beauty Products</p>
+                            <div style="margin: 15px 0; font-size: 0.8em; color: #666;">
+                                Luxury Hair Care • Skincare • Makeup
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="showcase-section">
+            <h2 class="section-title">Design Features</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px;">
+                <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; border-left: 4px solid #D4AF37;">
+                    <h4 style="color: #2C1810; margin-bottom: 10px;">🎨 Elegant Typography</h4>
+                    <p style="color: #666; font-size: 0.9em;">Uses Georgia serif font for sophistication and readability across all applications.</p>
+                </div>
+                
+                <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; border-left: 4px solid #DC143C;">
+                    <h4 style="color: #2C1810; margin-bottom: 10px;">💄 Beauty Elements</h4>
+                    <p style="color: #666; font-size: 0.9em;">Incorporates lipstick and makeup brush icons that instantly communicate beauty services.</p>
+                </div>
+                
+                <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; border-left: 4px solid #8B4513;">
+                    <h4 style="color: #2C1810; margin-bottom: 10px;">✨ Luxury Color Scheme</h4>
+                    <p style="color: #666; font-size: 0.9em;">Gold gradients and rich browns convey premium quality and sophistication.</p>
+                </div>
+                
+                <div style="background: #f8f9fa; padding: 20px; border-radius: 10px; border-left: 4px solid #B8860B;">
+                    <h4 style="color: #2C1810; margin-bottom: 10px;">📱 Versatile Design</h4>
+                    <p style="color: #666; font-size: 0.9em;">Scalable vector format works perfectly for signage, business cards, and digital media.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>© 2024 ÉLÉGANCE Beauty Salon - Professional Logo Design</p>
+            <p style="margin-top: 10px; font-size: 0.9em;">Perfect for salon signage, packaging, and marketing materials</p>
+        </div>
+    </div>
+</body>
+</html>
