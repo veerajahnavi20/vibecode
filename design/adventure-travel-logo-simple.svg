@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="150" viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mountainGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E5A87;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="riverGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00B4DB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0083B0;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="compassGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F7931E;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="150" fill="#F8F9FA"/>
+  
+  <!-- Mountains -->
+  <polygon points="0,90 30,60 60,75 90,45 120,65 150,50 180,60 210,45 240,55 270,45 300,70 300,150 0,150" 
+           fill="url(#mountainGradient)" opacity="0.9"/>
+  
+  <!-- Mountain peaks with snow -->
+  <polygon points="30,60 35,55 40,60" fill="#FFF" opacity="0.9"/>
+  <polygon points="90,45 95,40 100,45" fill="#FFF" opacity="0.9"/>
+  <polygon points="150,50 155,45 160,50" fill="#FFF" opacity="0.9"/>
+  <polygon points="210,45 215,40 220,45" fill="#FFF" opacity="0.9"/>
+  <polygon points="270,45 275,40 280,45" fill="#FFF" opacity="0.9"/>
+  
+  <!-- River -->
+  <path d="M 40 105 Q 70 100 100 105 Q 130 110 160 105 Q 190 100 220 105 Q 250 110 280 105 L 280 150 L 40 150 Z" 
+        fill="url(#riverGradient)" opacity="0.7"/>
+  
+  <!-- Compass -->
+  <g transform="translate(60, 45)">
+    <circle cx="0" cy="0" r="25" fill="#2C3E50" stroke="#34495E" stroke-width="2"/>
+    <circle cx="0" cy="0" r="20" fill="url(#compassGradient)"/>
+    
+    <!-- Compass needle -->
+    <line x1="0" y1="-18" x2="0" y2="18" stroke="#FFF" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="-18" y1="0" x2="18" y2="0" stroke="#FFF" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Compass center dot -->
+    <circle cx="0" cy="0" r="2" fill="#2C3E50"/>
+  </g>
+  
+  <!-- Company name placeholder -->
+  <text x="150" y="130" text-anchor="middle" fill="#2C3E50" font-family="Arial, sans-serif" font-size="18" font-weight="bold">
+    [COMPANY NAME]
+  </text>
+  
+  <!-- Tagline -->
+  <text x="150" y="145" text-anchor="middle" fill="#7F8C8D" font-family="Arial, sans-serif" font-size="10" font-style="italic">
+    Explore • Discover • Adventure
+  </text>
+</svg>
