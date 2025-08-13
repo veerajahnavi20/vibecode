@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lotusGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8F4F8;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#B8E6E6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7FB3D3;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="bgGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#F0F8FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E6F3FF;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="90" fill="url(#bgGradient)" stroke="#E8F4F8" stroke-width="1"/>
+  
+  <!-- Simplified lotus flower -->
+  <g transform="translate(100, 100)">
+    <!-- Outer petals -->
+    <path d="M0,-40 Q10,-30 20,-40 Q30,-50 40,-40 Q50,-30 60,-40 L60,-30 Q50,-20 40,-30 Q30,-40 20,-30 Q10,-20 0,-30 Z" fill="url(#lotusGradient)"/>
+    <path d="M40,0 Q30,10 40,20 Q50,30 40,40 Q30,50 40,60 L30,60 Q20,50 30,40 Q40,30 30,20 Q20,10 30,0 Z" fill="url(#lotusGradient)"/>
+    <path d="M0,40 Q-10,30 -20,40 Q-30,50 -40,40 Q-50,30 -60,40 L-60,30 Q-50,20 -40,30 Q-30,40 -20,30 Q-10,20 0,30 Z" fill="url(#lotusGradient)"/>
+    <path d="M-40,0 Q-30,-10 -40,-20 Q-50,-30 -40,-40 Q-30,-50 -40,-60 L-30,-60 Q-20,-50 -30,-40 Q-40,-30 -30,-20 Q-20,-10 -30,0 Z" fill="url(#lotusGradient)"/>
+    
+    <!-- Inner petals -->
+    <path d="M0,-25 Q8,-18 12,-25 Q16,-32 25,-25 Q32,-18 37,-25 L37,-18 Q32,-11 25,-18 Q16,-25 12,-18 Q8,-11 0,-18 Z" fill="#B8E6E6"/>
+    <path d="M25,0 Q18,8 25,12 Q32,16 25,25 Q18,32 25,37 L18,37 Q11,32 18,25 Q25,18 18,12 Q11,8 18,0 Z" fill="#B8E6E6"/>
+    <path d="M0,25 Q-8,18 -12,25 Q-16,32 -25,25 Q-32,18 -37,25 L-37,18 Q-32,11 -25,18 Q-16,25 -12,18 Q-8,11 0,18 Z" fill="#B8E6E6"/>
+    <path d="M-25,0 Q-18,-8 -25,-12 Q-32,-16 -25,-25 Q-18,-32 -25,-37 L-18,-37 Q-11,-32 -18,-25 Q-25,-18 -18,-12 Q-11,-8 -18,0 Z" fill="#B8E6E6"/>
+    
+    <!-- Center -->
+    <circle cx="0" cy="0" r="8" fill="#5A9BC3"/>
+    <circle cx="0" cy="0" r="5" fill="#4A7C59"/>
+  </g>
+  
+  <!-- Studio name -->
+  <text x="100" y="160" text-anchor="middle" font-family="'Segoe UI', Tahoma, Geneva, Verdana, sans-serif" font-size="16" font-weight="400" fill="#2C5F2D">SERENE YOGA</text>
+</svg>
