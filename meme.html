@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleep Struggle Meme</title>
+    <style>
+        body {
+            font-family: 'Impact', 'Arial Black', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .meme-container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            overflow: hidden;
+            max-width: 600px;
+            width: 100%;
+        }
+        
+        .meme-frame {
+            position: relative;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .top-frame {
+            background: #f8f9fa;
+            padding: 20px;
+            border-bottom: 3px solid #dee2e6;
+        }
+        
+        .bottom-frame {
+            background: #e9ecef;
+            padding: 20px;
+        }
+        
+        .meme-image {
+            width: 100%;
+            height: 200px;
+            background: #ddd;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cat-desk {
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+        }
+        
+        .dog-couch {
+            background: linear-gradient(45deg, #a8e6cf, #dcedc1);
+        }
+        
+        .image-placeholder {
+            font-size: 48px;
+            color: rgba(255,255,255,0.8);
+        }
+        
+        .meme-caption {
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+            color: #333;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            line-height: 1.3;
+            margin: 0;
+        }
+        
+        .top-caption {
+            color: #495057;
+        }
+        
+        .bottom-caption {
+            color: #6c757d;
+        }
+        
+        .meme-title {
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .download-btn {
+            display: block;
+            margin: 20px auto 0;
+            padding: 12px 24px;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .download-btn:hover {
+            transform: scale(1.05);
+        }
+        
+        @media (max-width: 768px) {
+            .meme-caption {
+                font-size: 18px;
+            }
+            
+            .meme-title {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="meme-title">😴 The Universal Sleep Struggle 😴</div>
+    
+    <div class="meme-container">
+        <div class="meme-frame top-frame">
+            <div class="meme-image cat-desk">
+                <div class="image-placeholder">🐱💻</div>
+            </div>
+            <p class="meme-caption top-caption">Me Googling "Why am I tired after sleeping 8 hours?"</p>
+        </div>
+        
+        <div class="meme-frame bottom-frame">
+            <div class="meme-image dog-couch">
+                <div class="image-placeholder">🐕🦝</div>
+            </div>
+            <p class="meme-caption bottom-caption">Also me: Proceeds to stay up until 3 a.m. watching videos of raccoons</p>
+        </div>
+    </div>
+    
+    <button class="download-btn" onclick="downloadMeme()">📥 Download Meme</button>
+
+    <script>
+        function downloadMeme() {
+            // Create a canvas to capture the meme
+            const memeContainer = document.querySelector('.meme-container');
+            const canvas = document.createElement('canvas');
+            const ctx = canvas.getContext('2d');
+            
+            // Set canvas size
+            canvas.width = memeContainer.offsetWidth;
+            canvas.height = memeContainer.offsetHeight;
+            
+            // Convert HTML to image (simplified version)
+            html2canvas(memeContainer).then(canvas => {
+                const link = document.createElement('a');
+                link.download = 'sleep-struggle-meme.png';
+                link.href = canvas.toDataURL();
+                link.click();
+            });
+        }
+        
+        // Add some interactive effects
+        document.querySelectorAll('.meme-image').forEach(img => {
+            img.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.02)';
+                this.style.transition = 'transform 0.3s ease';
+            });
+            
+            img.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+    
+    <!-- Include html2canvas for download functionality -->
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</body>
+</html>
