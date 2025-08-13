@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#FF6B9D" opacity="0.1" stroke="#FF6B9D" stroke-width="2"/>
+  
+  <!-- Main logo container -->
+  <g transform="translate(100, 100)">
+    
+    <!-- Central paw print -->
+    <g transform="translate(0, 10)">
+      <!-- Main paw pad -->
+      <ellipse cx="0" cy="0" rx="20" ry="15" fill="#FF6B9D"/>
+      <!-- Toe pads -->
+      <circle cx="-15" cy="-12" r="6" fill="#FF6B9D"/>
+      <circle cx="15" cy="-12" r="6" fill="#FF6B9D"/>
+      <circle cx="-10" cy="-20" r="6" fill="#FF6B9D"/>
+      <circle cx="10" cy="-20" r="6" fill="#FF6B9D"/>
+    </g>
+    
+    <!-- Dog silhouette (simplified) -->
+    <g transform="translate(-25, -15)">
+      <!-- Dog head -->
+      <circle cx="0" cy="0" r="12" fill="#4ECDC4"/>
+      <!-- Dog ears -->
+      <ellipse cx="-8" cy="-8" rx="5" ry="8" fill="#4ECDC4"/>
+      <ellipse cx="8" cy="-8" rx="5" ry="8" fill="#4ECDC4"/>
+      <!-- Dog nose -->
+      <ellipse cx="0" cy="2" rx="2" ry="1" fill="#2C3E50"/>
+      <!-- Dog eyes -->
+      <circle cx="-4" cy="-3" r="1.5" fill="#2C3E50"/>
+      <circle cx="4" cy="-3" r="1.5" fill="#2C3E50"/>
+    </g>
+    
+    <!-- Cat silhouette (simplified) -->
+    <g transform="translate(25, -15)">
+      <!-- Cat head -->
+      <circle cx="0" cy="0" r="12" fill="#FFE66D"/>
+      <!-- Cat ears -->
+      <path d="M -6 -8 L -8 -15 L -3 -10 Z" fill="#FFE66D"/>
+      <path d="M 6 -8 L 8 -15 L 3 -10 Z" fill="#FFE66D"/>
+      <!-- Cat nose -->
+      <ellipse cx="0" cy="2" rx="1.5" ry="0.8" fill="#2C3E50"/>
+      <!-- Cat eyes -->
+      <ellipse cx="-3" cy="-2" rx="1.5" ry="2" fill="#2C3E50"/>
+      <ellipse cx="3" cy="-2" rx="1.5" ry="2" fill="#2C3E50"/>
+    </g>
+  </g>
+  
+  <!-- Store name text -->
+  <text x="100" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2C3E50">
+    Pawsome Pets
+  </text>
+</svg>
