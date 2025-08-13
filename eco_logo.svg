@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient definitions -->
+    <linearGradient id="treeGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2d5a27;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4a7c59;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4a90a4;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#5ba3b8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4a90a4;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="leafGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7cb342;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8bc34a;stop-opacity:1" />
+    </linearGradient>
+    
+    <radialGradient id="circleGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#e8f5e8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#c8e6c9;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="80" fill="url(#circleGradient)" stroke="#4caf50" stroke-width="2"/>
+  
+  <!-- Tree trunk -->
+  <rect x="95" y="120" width="10" height="40" fill="#8d6e63" rx="2"/>
+  
+  <!-- Tree foliage (multiple circles for natural look) -->
+  <circle cx="85" cy="110" r="15" fill="url(#treeGradient)"/>
+  <circle cx="115" cy="110" r="15" fill="url(#treeGradient)"/>
+  <circle cx="100" cy="95" r="18" fill="url(#treeGradient)"/>
+  <circle cx="90" cy="85" r="12" fill="url(#treeGradient)"/>
+  <circle cx="110" cy="85" r="12" fill="url(#treeGradient)"/>
+  
+  <!-- Water waves -->
+  <path d="M 160 140 Q 170 130 180 140 Q 190 150 200 140 Q 210 130 220 140 Q 230 150 240 140" 
+        stroke="url(#waterGradient)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 160 150 Q 170 140 180 150 Q 190 160 200 150 Q 210 140 220 150 Q 230 160 240 150" 
+        stroke="url(#waterGradient)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Leaf elements -->
+  <ellipse cx="160" cy="80" rx="8" ry="4" fill="url(#leafGradient)" transform="rotate(45 160 80)"/>
+  <ellipse cx="180" cy="75" rx="6" ry="3" fill="url(#leafGradient)" transform="rotate(-30 180 75)"/>
+  <ellipse cx="200" cy="85" rx="7" ry="3.5" fill="url(#leafGradient)" transform="rotate(60 200 85)"/>
+  
+  <!-- Company name placeholder -->
+  <text x="200" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2e7d32">
+    [COMPANY NAME]
+  </text>
+  
+  <!-- Tagline -->
+  <text x="200" y="70" font-family="Arial, sans-serif" font-size="12" fill="#4caf50" text-anchor="middle">
+    Sustainable • Natural • Eco-Friendly
+  </text>
+  
+  <!-- Decorative elements -->
+  <circle cx="320" cy="60" r="3" fill="#8bc34a" opacity="0.7"/>
+  <circle cx="330" cy="80" r="2" fill="#8bc34a" opacity="0.5"/>
+  <circle cx="310" cy="90" r="2.5" fill="#8bc34a" opacity="0.6"/>
+  
+  <!-- Earth element -->
+  <circle cx="320" cy="120" r="15" fill="#4caf50" opacity="0.3"/>
+  <path d="M 305 120 Q 320 110 335 120 Q 320 130 305 120" fill="#81c784" opacity="0.5"/>
+</svg>

@@ -174,3 +174,117 @@ Click on image to view fullscreen and zoom
 Copyright (c) 2018 Atul Yadav http://github.com/atulmy
 
 The MIT License (http://www.opensource.org/licenses/mit-license.php)
+
+# Eco-Friendly Company Logo
+
+This SVG logo template is designed for eco-friendly companies, featuring:
+- **Green color palette** with various shades of green
+- **Natural elements**: Tree, water waves, and leaves
+- **Modern, clean aesthetic** suitable for digital and print use
+- **Sustainability-focused design** that communicates environmental consciousness
+
+## Features
+
+### Design Elements
+- **Tree**: Represents growth, nature, and sustainability
+- **Water waves**: Symbolizes life, purity, and natural resources
+- **Leaves**: Emphasizes organic, natural qualities
+- **Earth element**: Reinforces environmental consciousness
+- **Green gradients**: Creates depth and visual interest
+
+### Color Palette
+- **Primary greens**: #2e7d32, #4caf50, #8bc34a
+- **Water blues**: #4a90a4, #5ba3b8
+- **Earth tones**: #8d6e63 (tree trunk)
+- **Light greens**: #e8f5e8, #c8e6c9 (background)
+
+## Customization Instructions
+
+### 1. Replace Company Name
+Open `eco_logo.svg` in a text editor and find this line:
+```xml
+<text x="200" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#2e7d32">
+  [COMPANY NAME]
+</text>
+```
+
+Replace `[COMPANY NAME]` with your actual company name.
+
+### 2. Adjust Text Size
+If your company name is longer or shorter, you may need to adjust:
+- `font-size="24"` - Increase for shorter names, decrease for longer names
+- `x="200"` - Adjust horizontal position if needed
+
+### 3. Customize Tagline
+Find and modify this line:
+```xml
+<text x="200" y="70" font-family="Arial, sans-serif" font-size="12" fill="#4caf50" text-anchor="middle">
+  Sustainable • Natural • Eco-Friendly
+</text>
+```
+
+### 4. Color Adjustments
+You can modify the color values in the gradient definitions at the top of the file:
+- `treeGradient`: Tree foliage colors
+- `waterGradient`: Water wave colors
+- `leafGradient`: Leaf element colors
+- `circleGradient`: Background circle colors
+
+## Usage Guidelines
+
+### Digital Platforms
+- **Websites**: Use as-is, SVG scales perfectly
+- **Social Media**: Export to PNG at 1080x540px for optimal display
+- **Email signatures**: Export to PNG at 200x100px
+
+### Print Applications
+- **Business cards**: Export to PNG at 300 DPI, 2x1 inch
+- **Letterhead**: Export to PNG at 300 DPI, 3x1.5 inch
+- **Product packaging**: Export to PNG at 300 DPI, scale as needed
+
+### File Formats
+- **SVG**: Best for web and digital use (scalable)
+- **PNG**: Best for print and when transparency is needed
+- **JPG**: Use only when file size is critical (loses transparency)
+
+## Export Instructions
+
+### Using Inkscape (Free)
+1. Open `eco_logo.svg` in Inkscape
+2. Go to File → Export PNG Image
+3. Set desired dimensions and DPI
+4. Export
+
+### Using Adobe Illustrator
+1. Open `eco_logo.svg` in Illustrator
+2. Go to File → Export → Export As
+3. Choose format (PNG, JPG, etc.)
+4. Set resolution and export
+
+### Using Online Tools
+- **Convertio.co**: Upload SVG, convert to PNG/JPG
+- **CloudConvert.com**: Batch convert multiple formats
+
+## Brand Guidelines
+
+### Minimum Size
+- **Print**: 0.5 inches wide minimum
+- **Digital**: 50px wide minimum
+
+### Clear Space
+Maintain clear space around the logo equal to the height of the tree element.
+
+### Color Variations
+- **Full color**: Use as designed
+- **Single color**: Use only the darkest green (#2e7d32)
+- **White**: Use white version on dark backgrounds
+- **Black**: Use black version for high contrast needs
+
+## Accessibility
+- Ensure sufficient contrast ratio (4.5:1 minimum)
+- Provide alt text when using on websites
+- Consider colorblind-friendly alternatives if needed
+
+---
+
+**Note**: This logo template is designed to be easily customizable. For professional use, consider having a graphic designer refine the final version with your specific brand requirements.
