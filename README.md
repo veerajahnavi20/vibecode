@@ -174,3 +174,105 @@ Click on image to view fullscreen and zoom
 Copyright (c) 2018 Atul Yadav http://github.com/atulmy
 
 The MIT License (http://www.opensource.org/licenses/mit-license.php)
+
+# Non-Profit Organization Logo Template
+
+This is a compassionate and inspiring logo template designed for non-profit organizations. The logo features symbols of unity, support, and hope with a warm, hopeful color palette.
+
+## Logo Features
+
+### Design Elements
+- **Unity Symbol**: Interlocking hands representing community and togetherness
+- **Compassion Symbol**: Heart representing care and empathy
+- **Support Symbol**: Upward arrows representing growth and progress
+- **Hopeful Color Palette**: 
+  - Blue to purple gradient (trust, stability, creativity)
+  - Warm red heart (compassion, love)
+  - Golden hands (warmth, support, value)
+
+### Technical Specifications
+- **Format**: SVG (scalable vector graphics)
+- **Dimensions**: 400x300 pixels (scalable)
+- **Colors**: Optimized for both digital and print use
+- **Accessibility**: High contrast ratios for visibility
+
+## Customization Guide
+
+### 1. Organization Name
+Replace `[ORGANIZATION NAME]` in the SVG file with your organization's name.
+
+### 2. Tagline
+Modify the tagline "Unity • Support • Hope" to reflect your organization's specific mission and values.
+
+### 3. Color Customization
+The logo uses these color schemes that can be modified:
+
+#### Primary Colors (Blue-Purple Gradient)
+- Start: `#4A90E2` (trustworthy blue)
+- End: `#7B68EE` (creative purple)
+
+#### Heart Colors (Red Gradient)
+- Start: `#FF6B6B` (warm red)
+- End: `#FF8E8E` (soft red)
+
+#### Hands Colors (Gold Gradient)
+- Start: `#FFD93D` (warm gold)
+- End: `#FFE66D` (bright gold)
+
+### 4. Cause-Specific Customization
+
+#### For Environmental Organizations
+- Consider changing the heart to a leaf or tree symbol
+- Use green color gradients
+- Add nature-inspired elements
+
+#### For Educational Organizations
+- Add book or graduation cap symbols
+- Use academic colors (navy, gold)
+- Include learning-related icons
+
+#### For Healthcare Organizations
+- Add medical cross or caduceus symbols
+- Use medical blues and whites
+- Include healing-related elements
+
+#### For Social Justice Organizations
+- Add scales of justice or dove symbols
+- Use strong, bold colors
+- Include equality symbols
+
+## Usage Guidelines
+
+### Digital Platforms
+- **Website**: Use the SVG directly for crisp scaling
+- **Social Media**: Export as PNG at recommended sizes
+- **Email**: Use as embedded image or attachment
+
+### Print Materials
+- **Business Cards**: Minimum 300 DPI
+- **Brochures**: Vector format for any size
+- **Banners**: Scale without quality loss
+
+### File Formats
+- **SVG**: Best for web and digital use
+- **PNG**: For social media and web graphics
+- **PDF**: For print materials
+- **EPS**: For professional printing
+
+## Accessibility Considerations
+
+- High contrast ratios for visibility
+- Scalable design for various sizes
+- Clear, readable typography
+- Meaningful symbols that transcend language barriers
+
+## Legal Considerations
+
+- This template is provided as a starting point
+- Ensure your organization has rights to use any custom fonts
+- Consider trademark searches for your organization name
+- Consult with legal professionals for official logo registration
+
+## Support
+
+For customization assistance or questions about implementing this logo for your specific cause, consider consulting with a graphic designer who can help adapt the design to your organization's unique needs and branding requirements.
