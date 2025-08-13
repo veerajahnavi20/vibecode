@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" role="img" aria-label="Gym logo - stacked">
+	<defs>
+		<linearGradient id="pulseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+			<stop offset="0%" stop-color="#FF0055"/>
+			<stop offset="100%" stop-color="#FF8E00"/>
+		</linearGradient>
+		<mask id="bellMask">
+			<rect x="0" y="0" width="500" height="500" fill="black"/>
+			<g fill="white" transform="translate(140,60)">
+				<circle cx="160" cy="210" r="120"/>
+				<rect x="100" y="70" width="120" height="70" rx="35"/>
+				<rect x="130" y="130" width="60" height="40"/>
+			</g>
+			<path d="M275 180 L355 205 L315 280 L375 280 L295 390 L325 300 L260 300 Z" fill="black"/>
+		</mask>
+	</defs>
+
+	<g id="icon">
+		<rect x="150" y="40" width="500" height="500" fill="url(#pulseGradient)" mask="url(#bellMask)"/>
+	</g>
+
+	<g id="wordmark">
+		<text x="400" y="760" text-anchor="middle" fill="#0F172A" font-family="Anton, 'Bebas Neue', Oswald, Impact, 'Arial Black', sans-serif" font-size="160" font-weight="900" letter-spacing="4" transform="skewX(-8)" data-company="COMPANY NAME">COMPANY NAME</text>
+	</g>
+</svg>
