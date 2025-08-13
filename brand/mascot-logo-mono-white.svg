@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Mascot Logo Monochrome (White)</title>
+  <desc id="desc">Simplified white silhouette mascot with wordmark for single-color use on dark backgrounds.</desc>
+  <defs>
+    <style>
+      .wordmark { font-family: 'Fredoka One', 'Baloo 2', 'Poppins', 'Arial Rounded MT Bold', Arial, sans-serif; font-weight: 800; letter-spacing: 1.5px; }
+    </style>
+  </defs>
+
+  <rect width="100%" height="100%" fill="#111827"/>
+
+  <!-- Bear silhouette: head + ears -->
+  <g transform="translate(120, 40)" fill="#FFFFFF">
+    <circle cx="220" cy="260" r="160"/>
+    <circle cx="120" cy="140" r="64"/>
+    <circle cx="320" cy="140" r="64"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(520, 0)">
+    <text x="120" y="320" text-anchor="start" font-size="160" fill="#FFFFFF" class="wordmark">
+      <tspan id="storeName">Your Store Name</tspan>
+    </text>
+  </g>
+</svg>
