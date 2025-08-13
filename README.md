@@ -1,176 +1,163 @@
-> # 🆕 Upgraded version is now available!
-> An upgraded and more modern version with full-stack monorepo, featuring an event-driven, highly scalable architecture using Node.js, React, Redis, MongoDB, and Docker is now available,
- check out [github.com/atulmy/fullstack-event-driven-architecture](https://github.com/atulmy/fullstack-event-driven-architecture)
+# 🎬 Cinematic Selfie Transformer
 
+Transform your selfie photos into stunning cinematic images with disco lighting effects! This web-based application allows you to create professional-looking cinematic photos with just a few clicks.
 
-![Crate](https://raw.githubusercontent.com/atulmy/atulmy.github.io/master/images/crate/hero-with-link.png)
+## ✨ Features
 
-# Crate 👕👖📦
+- **🎨 Disco Lighting Effects**: Choose from 6 vibrant colors (Purple, Blue, Green, Pink, Orange, Red)
+- **🌟 Face Enhancement**: Automatically brightens your face while fading surrounding areas
+- **🎭 Plain Background**: Creates a cinematic blur effect on the background
+- **👕 Clothing Replacement**: Replaces clothing with a plain fancy T-shirt design
+- **🎬 Cinematic Effects**: Professional color grading and vignette effects
+- **📱 Web-Based**: No installation required - works in any modern browser
+- **💾 Download Ready**: Save your transformed photos instantly
 
-#### Get monthly subscription of trendy clothes and accessories.
-- **API** built with Node, GraphQL, Express, Sequelize (MySQL) and JWT Auth
-- **WebApp** built with React and Redux along with Server Side Rendering (SSR) / SEO friendly
-- **Mobile** (Android and iOS) Native App build with React Native
-- Written in ES6+ using Babel + Webpack
-- Designed using Adobe Experience Design. Preview it [here](https://xd.adobe.com/view/a662a49f-57e7-4ffd-91bd-080b150b0317/).
+## 🚀 Quick Start
 
+### Option 1: Web Application (Recommended)
 
-## Features
-- Modular and easily scalable code structure
-- Emphasis on developer experience
-- UI components in separate folder which can be swapped for your favorite UI framework easily
-- Responsive UI for React Native to support Mobile and Tablet
-- GraphQL schema with associations
-- Database migration and data seeding
-- User authentication using JSON Web Tokens with GraphQL API
-- File upload feature with GraphQL
-- React storybook demonstrating UI components for web
-- Server side rendering
-- Multi-package setup and dev scripts for an automated dev experiance
+1. **Start the server**:
+   ```bash
+   python3 serve_app.py
+   ```
 
+2. **Open your browser** and go to:
+   ```
+   http://localhost:8000
+   ```
 
-## Useful for
-- Developers with basic knowledge on React exploring advance React projects
-- Developers learning React Native
-- Exploring GraphQL
-- Scalable project structure and code
-- Starter application for Mobile and Web along with SSR
-- Multi-package scripts
-- Sample project with combination of all above
+3. **Upload your selfie** by clicking the upload area or dragging and dropping
 
+4. **Customize your settings**:
+   - Choose disco light color
+   - Adjust light intensity
+   - Set face brightness
 
-## Screenshots and GIFs
-Click on image to view fullscreen and zoom
+5. **Click "Transform Selfie"** and wait for the magic to happen!
 
-### Desktop
-[IMAGE](https://github.com/atulmy/atulmy.github.io/blob/master/images/crate/desktop-all-with-link.png)
+6. **Download your result** when complete
 
-![Crate Desktop](https://raw.githubusercontent.com/atulmy/atulmy.github.io/master/images/crate/desktop-all-with-link.png)
+### Option 2: Direct File Access
 
-### Mobile
-[IMAGE](https://github.com/atulmy/atulmy.github.io/blob/master/images/crate/mobile-all-with-link.png) · [GIF](https://github.com/atulmy/atulmy.github.io/blob/master/images/crate/mobile.gif)
+If you prefer to open the HTML file directly:
 
-![Crate Mobile](https://raw.githubusercontent.com/atulmy/atulmy.github.io/master/images/crate/mobile-all-with-link.png)
+1. Open `cinematic_selfie_web.html` in your web browser
+2. Follow the same steps as above
 
-### Tablet
-[IMAGE](https://github.com/atulmy/atulmy.github.io/blob/master/images/crate/tablet-all-with-link.png) · [GIF](https://github.com/atulmy/atulmy.github.io/blob/master/images/crate/tablet.gif)
+## 🎯 How to Use
 
-![Crate Tablet](https://raw.githubusercontent.com/atulmy/atulmy.github.io/master/images/crate/tablet-all-with-link.png)
+### Step 1: Upload Your Selfie
+- Click the upload area or drag & drop your image
+- Supported formats: JPG, PNG, GIF
+- Maximum file size: 10MB
+- For best results, use a clear, well-lit selfie with your face clearly visible
 
+### Step 2: Customize Settings
+- **Disco Light Color**: Choose from Purple, Blue, Green, Pink, Orange, or Red
+- **Light Intensity**: Adjust how strong the disco lighting effect appears (0.1 - 1.0)
+- **Face Brightness**: Control how much your face is brightened (1.0x - 2.0x)
 
-## Core Structure
-    code
-      ├── package.json
-      │
-      ├── api (api.example.com)
-      │   ├── public
-      │   ├── src
-      │   │   ├── config
-      │   │   ├── migrations
-      │   │   ├── modules
-      │   │   ├── seeders
-      │   │   ├── setup
-      │   │   └── index.js
-      │   │
-      │   └── package.json
-      │
-      ├── mobile (Android, iOS)
-      │   ├── assets
-      │   ├── src
-      │   │   ├── modules
-      │   │   ├── setup
-      │   │   ├── ui
-      │   │   └── index.js
-      │   │
-      │   └── package.json
-      │
-      ├── web (example.com)
-      │   ├── public
-      │   ├── src
-      │   │   ├── modules
-      │   │   ├── setup
-      │   │   ├── ui
-      │   │   └── index.js
-      │   ├── storybook
-      │   │
-      │   └── package.json
-      │
-      ├── .gitignore
-      └── README.md
+### Step 3: Transform
+- Click the "Transform Selfie" button
+- Wait for the processing to complete (usually takes 2-3 seconds)
+- Preview your cinematic result side-by-side with the original
 
+### Step 4: Download
+- Click "Download Result" to save your cinematic selfie
+- The image will be saved as `cinematic_selfie.png`
 
-## Setup and Running
-- Prerequisites
-  - Node
-  - MySQL (or Postgres / Sqlite / MSSQL)
-- Clone repo `git clone git@github.com:atulmy/crate.git crate`
-- Switch to `code` directory `cd code`
-- Configurations
-  - Modify `/api/src/config/database.json` for database credentials
-  - Modify `/api/.env` for PORT (optional)
-  - Modify `/web/.env` for PORT / API URL (optional)
-  - Modify `/mobile/src/setup/config.json` for API URL (tip: use `ifconfig` to get your local IP address)
-- Setup
-  - API: Install packages and database setup (migrations and seed) `cd api` and `npm run setup`
-  - Webapp: Install packages `cd web` and `npm install`
-  - Mobile: 
-    1. Install packages `cd mobile` and `npm install`
-    2. Install iOS dependencies `cd mobile/ios` `pod install`
-- Development
-  - Run API `cd api` and `npm start`, browse GraphiQL at http://localhost:8000/
-  - Run Webapp `cd web` and `npm start`, browse webapp at http://localhost:3000/
-  - Run Mobile `cd mobile` and `npx react-native run-ios` for iOS and `npx react-native run-android` for Android
-- Production
-  - Run API `cd api` and `npm run start:prod`, creates an optimized build in `build` directory and runs the server
-  - Run Webapp `cd web` and `npm run start:prod`, creates an optimized build in `build` directory and runs the server
+## 🎨 Effects Explained
 
-## Multi-package automation
-- New developers are advised to run through the above 'setup and running' process before reading further.
-- Optional multi-package automation for faster setup and easier dev environment initiation.
-- No need to cd to sub-folders unless working with mobile or running a production build.
-- Once Node, MySQL, repo clone and configuration are setup correctly
-    - Switch to `code` directory `cd code`
-    - Setup
-        - Setup API, Webapp and Mobile with a single command `npm run setup`
-    - Development
-        - Run API and Webapp `npm start`, browse GraphiQL at http://localhost:8000/ and Webapp at http://localhost:8000/
-        - Run API alone `npm start:api`, browse GraphiQL at http://localhost:8000/
-        - Run Webapp alone `npm start:web`, browse webapp at http://localhost:3000/
+### Disco Lighting
+Creates multiple light sources with radial gradients that simulate disco ball effects. The lights blend naturally with your photo while maintaining visibility.
 
-## Resources and Inspirations
-- ✍️ Opinionated project architecture for Full-Stack JavaScript Applications - [GitHub](https://github.com/atulmy/fullstack-javascript-architecture)
-- 🌈 Simple Fullstack GraphQL Application - [GitHub](https://github.com/atulmy/fullstack-graphql)
-- 🌐 Universal react application with server side rendering - [GitHub](https://github.com/atulmy/universal-react)
-- Container Components - [Medium Post](https://medium.com/@learnreact/container-components-c0e67432e005)
-- Zero to GraphQL in 30 Minutes - [YouTube](https://www.youtube.com/watch?v=UBGzsb2UkeY&list=PLkuiMQfg5DujhOSZ1A8kDl0hKV_ICTjp-)
-- Building a GraphQL Server [YouTube Playlist](https://www.youtube.com/playlist?list=PLillGF-RfqbYZty73_PHBqKRDnv7ikh68)
-- Universal JavaScript Web Applications with React by [Luciano Mammino](https://github.com/lmammino) - [YouTube](https://www.youtube.com/watch?v=0VEwRFP8WtI)
-- Building Youtube UI in React Native in 30 Mins - [YouTube](https://www.youtube.com/watch?v=LdKtugH-sb8)
-- Building Stellar Mobile UX With React Native - [YouTube](https://www.youtube.com/watch?v=ssXB9RMTpTs)
-- Free MySQL hosting https://remotemysql.com
+### Face Enhancement
+Uses a radial gradient to brighten the center area (your face) while gradually darkening the surrounding areas, creating a dramatic spotlight effect.
 
+### Cinematic Color Grading
+- Enhances contrast for a more dramatic look
+- Applies subtle color adjustments for a professional appearance
+- Adds a vignette effect to draw focus to the center
 
-## Why open source a project and not a boilerplate or framework?
-- While building a new project with Node, you can basically start scratch, adding libraries and tools as you go on building it further.
-- Comparing with any other languague, you usually start with a framework, for example, Laravel (PHP), Django (Python) or Ruby on Rails (Ruby) which includes a ton of features and codebase which you never end up using.
-- I've personally found, learning by going through a good project codebase step by step while building your own project helps in ease of understanding and remembering
+### Background Processing
+- Blurs and desaturates the background while keeping your face sharp
+- Creates a plain, cinematic background effect
 
+## 💡 Tips for Best Results
 
-## Author
-- Atul Yadav - [GitHub](https://github.com/atulmy) · [Twitter](https://twitter.com/atulmy)
+1. **Use a clear selfie** with good lighting and your face clearly visible
+2. **Avoid complex backgrounds** - the app works best with simple backgrounds
+3. **Front-facing photos** work best for face detection
+4. **Higher resolution images** produce better results
+5. **Experiment with different colors** and settings to find your perfect look
 
+## 🔧 Technical Details
 
-## Contributors
-- Ebou Jobe - [GitHub](https://github.com/ebouJ)
-- Nenad Radovanovic - [GitHub](https://github.com/nrcloud) · [Twitter](https://twitter.com/publicshone)
-- Nicholas Drew - [GitHub](https://github.com/nickdrew)
-- Mateus Abdala - [GitHub](https://github.com/mateusabdala)
-- Hossein Nedaee - [GitHub](https://github.com/hosseinnedaee)
-- Mohammad Afzal - [GitHub](https://github.com/afzalex)
-- [YOUR NAME HERE] - Feel free to contribute to the codebase by resolving any open issues, refactoring, adding new features, writing test cases or any other way to make the project better and helpful to the community. Feel free to fork and send pull requests.
+### Web Application
+- Built with HTML5 Canvas and JavaScript
+- No server-side processing - everything happens in your browser
+- Uses modern web APIs for image manipulation
+- Responsive design works on desktop and mobile
 
+### Python Script (Alternative)
+If you prefer a command-line approach, there's also a Python version:
+```bash
+# Install dependencies
+pip install -r requirements.txt
 
-## License
-Copyright (c) 2018 Atul Yadav http://github.com/atulmy
+# Transform an image
+python cinematic_selfie_transformer.py your_selfie.jpg -c blue -o result.jpg
+```
 
-The MIT License (http://www.opensource.org/licenses/mit-license.php)
+## 🐛 Troubleshooting
+
+### Common Issues
+
+**"No face detected"**
+- Make sure your face is clearly visible and well-lit
+- Try a different photo with better lighting
+- Ensure your face is not too small in the frame
+
+**Poor quality results**
+- Use a higher resolution image
+- Make sure the image is well-lit
+- Try adjusting the light intensity and face brightness settings
+
+**Browser compatibility**
+- Use a modern browser (Chrome, Firefox, Safari, Edge)
+- Enable JavaScript in your browser
+- Try refreshing the page if the app doesn't load
+
+**Server won't start**
+- Make sure port 8000 is not in use
+- Try a different port: `python3 serve_app.py --port 8080`
+- Check that you have Python 3.7+ installed
+
+## 📁 File Structure
+
+```
+├── cinematic_selfie_web.html    # Main web application
+├── serve_app.py                 # Simple HTTP server
+├── cinematic_selfie_transformer.py  # Python version (alternative)
+├── requirements.txt             # Python dependencies
+├── demo_transform.py            # Demo script for Python version
+└── README.md                    # This file
+```
+
+## 🤝 Contributing
+
+Feel free to improve the application! Some ideas:
+- Add more disco light patterns
+- Implement face detection for better results
+- Add more clothing options
+- Create additional cinematic effects
+
+## 📄 License
+
+This project is open source and available under the MIT License.
+
+---
+
+**Enjoy creating your cinematic selfies! 🎬✨**
+
+*Transform your ordinary selfies into extraordinary cinematic masterpieces with just a few clicks!*
