@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Fitness Gym Logo</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            color: white;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        
+        .logo-display {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 30px 0;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .logo-container {
+            display: inline-block;
+            margin: 20px;
+            transition: transform 0.3s ease;
+        }
+        
+        .logo-container:hover {
+            transform: scale(1.05);
+        }
+        
+        .logo-container svg {
+            max-width: 100%;
+            height: auto;
+            filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .feature {
+            background: rgba(255,255,255,0.1);
+            padding: 20px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+        
+        .feature h3 {
+            color: #ff6b35;
+            margin-bottom: 10px;
+        }
+        
+        .customization {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            text-align: left;
+        }
+        
+        .customization h2 {
+            color: #ff6b35;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .customization ol {
+            line-height: 1.8;
+        }
+        
+        .download-section {
+            margin: 40px 0;
+        }
+        
+        .download-btn {
+            background: linear-gradient(45deg, #ff6b35, #f7931e);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(255,107,53,0.3);
+        }
+        
+        .color-palette {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .color-swatch {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            border: 3px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .color-info {
+            text-align: center;
+            font-size: 0.9em;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏋️ Dynamic Fitness Gym Logo</h1>
+        <p class="subtitle">Bold • Energetic • Professional</p>
+        
+        <div class="logo-display">
+            <div class="logo-container">
+                <object data="gym_logo.svg" type="image/svg+xml" width="400" height="200">
+                    <img src="gym_logo.svg" alt="Dynamic Fitness Gym Logo" width="400" height="200">
+                </object>
+            </div>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <h3>🎨 Vibrant Colors</h3>
+                <p>Dynamic gradient from deep blue to energetic orange, creating a powerful visual impact</p>
+            </div>
+            <div class="feature">
+                <h3>💪 Strength Symbolism</h3>
+                <p>Dumbbell icon represents fitness and strength, universally recognized</p>
+            </div>
+            <div class="feature">
+                <h3>⚡ Energetic Design</h3>
+                <p>Dynamic curved lines and glowing effects convey movement and vitality</p>
+            </div>
+            <div class="feature">
+                <h3>📱 Versatile Format</h3>
+                <p>SVG format ensures crisp quality at any size for all applications</p>
+            </div>
+        </div>
+        
+        <div class="color-palette">
+            <div>
+                <div class="color-swatch" style="background: linear-gradient(45deg, #1e3c72, #2a5298);"></div>
+                <div class="color-info">Primary Blue<br>#1e3c72 - #2a5298</div>
+            </div>
+            <div>
+                <div class="color-swatch" style="background: linear-gradient(45deg, #ff6b35, #f7931e);"></div>
+                <div class="color-info">Accent Orange<br>#ff6b35 - #f7931e</div>
+            </div>
+            <div>
+                <div class="color-swatch" style="background: #ffffff;"></div>
+                <div class="color-info">White<br>#ffffff</div>
+            </div>
+        </div>
+        
+        <div class="customization">
+            <h2>Customization Instructions</h2>
+            <ol>
+                <li><strong>Replace Company Name:</strong> Open the SVG file in any text editor and replace "[GYM NAME]" with your actual gym name</li>
+                <li><strong>Adjust Colors:</strong> Modify the gradient colors in the &lt;defs&gt; section to match your brand colors</li>
+                <li><strong>Change Tagline:</strong> Update "STRENGTH • VITALITY • POWER" with your preferred tagline</li>
+                <li><strong>Resize:</strong> The SVG is scalable - adjust the width and height attributes as needed</li>
+                <li><strong>Export Formats:</strong> Use online converters to export to PNG, JPG, or other formats for different applications</li>
+            </ol>
+        </div>
+        
+        <div class="download-section">
+            <a href="gym_logo.svg" download class="download-btn">📥 Download SVG Logo</a>
+            <a href="gym_logo_demo.html" download class="download-btn">📄 Download Demo Page</a>
+        </div>
+        
+        <div class="customization">
+            <h2>Usage Recommendations</h2>
+            <ul style="line-height: 1.8;">
+                <li><strong>Gym Apparel:</strong> Perfect for t-shirts, hoodies, and workout gear</li>
+                <li><strong>Signage:</strong> Ideal for gym entrance signs, wall graphics, and banners</li>
+                <li><strong>Digital Marketing:</strong> Great for social media, websites, and email campaigns</li>
+                <li><strong>Print Materials:</strong> Excellent for business cards, flyers, and brochures</li>
+                <li><strong>Equipment Branding:</strong> Can be applied to gym equipment and accessories</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

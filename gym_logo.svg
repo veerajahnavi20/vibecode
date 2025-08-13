@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="200" viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3c72;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2a5298;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff6b35;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#f7931e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff6b35;stop-opacity:1" />
+    </linearGradient>
+    
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge> 
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="200" fill="url(#bgGradient)" rx="20"/>
+  
+  <!-- Dynamic lines representing energy and movement -->
+  <g stroke="url(#accentGradient)" stroke-width="3" fill="none" opacity="0.8">
+    <path d="M 50 150 Q 100 100 150 150 Q 200 200 250 150 Q 300 100 350 150" filter="url(#glow)"/>
+    <path d="M 50 140 Q 100 90 150 140 Q 200 190 250 140 Q 300 90 350 140" opacity="0.6"/>
+    <path d="M 50 160 Q 100 110 150 160 Q 200 210 250 160 Q 300 110 350 160" opacity="0.4"/>
+  </g>
+  
+  <!-- Dumbbell icon representing strength -->
+  <g transform="translate(320, 80)">
+    <!-- Left weight -->
+    <circle cx="-25" cy="0" r="12" fill="url(#accentGradient)" filter="url(#glow)"/>
+    <!-- Right weight -->
+    <circle cx="25" cy="0" r="12" fill="url(#accentGradient)" filter="url(#glow)"/>
+    <!-- Bar -->
+    <rect x="-30" y="-3" width="60" height="6" fill="url(#accentGradient)" rx="3"/>
+    <!-- Center grip -->
+    <rect x="-8" y="-6" width="16" height="12" fill="#ffffff" rx="3" opacity="0.9"/>
+  </g>
+  
+  <!-- Company name placeholder -->
+  <text x="200" y="60" font-family="Arial Black, sans-serif" font-size="32" font-weight="900" 
+        text-anchor="middle" fill="#ffffff" filter="url(#glow)">
+    [GYM NAME]
+  </text>
+  
+  <!-- Tagline -->
+  <text x="200" y="85" font-family="Arial, sans-serif" font-size="14" font-weight="bold" 
+        text-anchor="middle" fill="#f7931e" opacity="0.9">
+    STRENGTH • VITALITY • POWER
+  </text>
+  
+  <!-- Energetic accent elements -->
+  <g fill="url(#accentGradient)" opacity="0.7">
+    <!-- Top left accent -->
+    <circle cx="30" cy="30" r="8"/>
+    <circle cx="45" cy="25" r="5"/>
+    <circle cx="25" cy="45" r="4"/>
+    
+    <!-- Bottom right accent -->
+    <circle cx="370" cy="170" r="8"/>
+    <circle cx="355" cy="175" r="5"/>
+    <circle cx="375" cy="155" r="4"/>
+  </g>
+  
+  <!-- Dynamic border -->
+  <rect x="5" y="5" width="390" height="190" fill="none" stroke="url(#accentGradient)" 
+        stroke-width="2" rx="20" opacity="0.6"/>
+</svg>
