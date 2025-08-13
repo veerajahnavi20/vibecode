@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Startup Logo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .logo-container {
+            position: relative;
+            width: 300px;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        .logo-svg {
+            width: 100%;
+            height: 100%;
+            filter: drop-shadow(0 20px 40px rgba(59, 130, 246, 0.3));
+        }
+
+        .company-name {
+            position: absolute;
+            bottom: -60px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 24px;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            opacity: 0.9;
+            animation: glow 3s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px rgba(59, 130, 246, 0.5); }
+            to { text-shadow: 0 0 20px rgba(59, 130, 246, 0.8), 0 0 30px rgba(59, 130, 246, 0.6); }
+        }
+
+        .logo-parts {
+            animation: pulse 4s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.8; }
+        }
+
+        .controls {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(30, 41, 59, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+            color: white;
+        }
+
+        .control-group {
+            margin-bottom: 15px;
+        }
+
+        .control-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 12px;
+            color: #94a3b8;
+        }
+
+        .control-group input {
+            width: 100%;
+            background: rgba(15, 23, 42, 0.5);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 6px;
+            padding: 8px;
+            color: white;
+            font-size: 14px;
+        }
+
+        .control-group input:focus {
+            outline: none;
+            border-color: #3b82f6;
+            box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+        }
+
+        .export-btn {
+            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+            border: none;
+            border-radius: 8px;
+            padding: 10px 20px;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .export-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(59, 130, 246, 0.3);
+        }
+
+        .color-palette {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .color-option {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .color-option:hover {
+            transform: scale(1.1);
+        }
+
+        .color-option.active {
+            border-color: white;
+        }
+
+        .info-panel {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(30, 41, 59, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(59, 130, 246, 0.3);
+            border-radius: 12px;
+            padding: 20px;
+            color: white;
+            max-width: 300px;
+        }
+
+        .info-panel h3 {
+            margin-bottom: 10px;
+            color: #3b82f6;
+        }
+
+        .info-panel p {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo-container">
+        <div class="logo">
+            <svg class="logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#1d4ed8;stop-opacity:1" />
+                    </linearGradient>
+                    <linearGradient id="secondaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+                    </linearGradient>
+                    <filter id="glow">
+                        <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                        <feMerge> 
+                            <feMergeNode in="coloredBlur"/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+                
+                <!-- Main geometric shapes -->
+                <g class="logo-parts">
+                    <!-- Central hexagon -->
+                    <polygon 
+                        points="100,20 140,40 140,80 100,100 60,80 60,40" 
+                        fill="url(#primaryGradient)" 
+                        stroke="#ffffff" 
+                        stroke-width="2"
+                        opacity="0.9"
+                    />
+                    
+                    <!-- Rotating triangles -->
+                    <g transform="rotate(0 100 100)">
+                        <polygon 
+                            points="100,30 120,50 80,50" 
+                            fill="url(#secondaryGradient)" 
+                            opacity="0.8"
+                        />
+                    </g>
+                    <g transform="rotate(120 100 100)">
+                        <polygon 
+                            points="100,30 120,50 80,50" 
+                            fill="url(#secondaryGradient)" 
+                            opacity="0.8"
+                        />
+                    </g>
+                    <g transform="rotate(240 100 100)">
+                        <polygon 
+                            points="100,30 120,50 80,50" 
+                            fill="url(#secondaryGradient)" 
+                            opacity="0.8"
+                        />
+                    </g>
+                    
+                    <!-- Inner circle -->
+                    <circle 
+                        cx="100" 
+                        cy="100" 
+                        r="15" 
+                        fill="#ffffff" 
+                        opacity="0.9"
+                    />
+                    
+                    <!-- Connecting lines -->
+                    <line x1="100" y1="20" x2="100" y2="30" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+                    <line x1="140" y1="40" x2="130" y2="50" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+                    <line x1="140" y1="80" x2="130" y2="70" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+                    <line x1="100" y1="100" x2="100" y2="90" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+                    <line x1="60" y1="80" x2="70" y2="70" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+                    <line x1="60" y1="40" x2="70" y2="50" stroke="#ffffff" stroke-width="2" opacity="0.6"/>
+                </g>
+            </svg>
+        </div>
+        <div class="company-name" id="companyName">[Company Name]</div>
+    </div>
+
+    <div class="controls">
+        <div class="control-group">
+            <label for="companyNameInput">Company Name:</label>
+            <input type="text" id="companyNameInput" placeholder="Enter company name" value="[Company Name]">
+        </div>
+        
+        <div class="control-group">
+            <label>Color Scheme:</label>
+            <div class="color-palette">
+                <div class="color-option active" style="background: linear-gradient(135deg, #3b82f6, #1d4ed8);" data-scheme="blue"></div>
+                <div class="color-option" style="background: linear-gradient(135deg, #10b981, #059669);" data-scheme="green"></div>
+                <div class="color-option" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);" data-scheme="purple"></div>
+                <div class="color-option" style="background: linear-gradient(135deg, #f59e0b, #d97706);" data-scheme="orange"></div>
+                <div class="color-option" style="background: linear-gradient(135deg, #ef4444, #dc2626);" data-scheme="red"></div>
+            </div>
+        </div>
+        
+        <button class="export-btn" onclick="exportLogo()">Export Logo</button>
+    </div>
+
+    <div class="info-panel">
+        <h3>Logo Features</h3>
+        <p>• Minimalist geometric design with hexagon and triangles</p>
+        <p>• Cool blue gradient color scheme</p>
+        <p>• Smooth animations and hover effects</p>
+        <p>• Scalable SVG format for all media</p>
+        <p>• Customizable company name and colors</p>
+    </div>
+
+    <script>
+        // Company name customization
+        document.getElementById('companyNameInput').addEventListener('input', function(e) {
+            document.getElementById('companyName').textContent = e.target.value || '[Company Name]';
+        });
+
+        // Color scheme switching
+        const colorOptions = document.querySelectorAll('.color-option');
+        colorOptions.forEach(option => {
+            option.addEventListener('click', function() {
+                // Remove active class from all options
+                colorOptions.forEach(opt => opt.classList.remove('active'));
+                // Add active class to clicked option
+                this.classList.add('active');
+                
+                // Apply color scheme
+                const scheme = this.dataset.scheme;
+                applyColorScheme(scheme);
+            });
+        });
+
+        function applyColorScheme(scheme) {
+            const svg = document.querySelector('.logo-svg');
+            const gradients = {
+                blue: {
+                    primary: ['#3b82f6', '#1d4ed8'],
+                    secondary: ['#60a5fa', '#3b82f6']
+                },
+                green: {
+                    primary: ['#10b981', '#059669'],
+                    secondary: ['#34d399', '#10b981']
+                },
+                purple: {
+                    primary: ['#8b5cf6', '#7c3aed'],
+                    secondary: ['#a78bfa', '#8b5cf6']
+                },
+                orange: {
+                    primary: ['#f59e0b', '#d97706'],
+                    secondary: ['#fbbf24', '#f59e0b']
+                },
+                red: {
+                    primary: ['#ef4444', '#dc2626'],
+                    secondary: ['#f87171', '#ef4444']
+                }
+            };
+
+            const colors = gradients[scheme];
+            
+            // Update gradients
+            const primaryGradient = svg.querySelector('#primaryGradient');
+            const secondaryGradient = svg.querySelector('#secondaryGradient');
+            
+            primaryGradient.children[0].setAttribute('stop-color', colors.primary[0]);
+            primaryGradient.children[1].setAttribute('stop-color', colors.primary[1]);
+            secondaryGradient.children[0].setAttribute('stop-color', colors.secondary[0]);
+            secondaryGradient.children[1].setAttribute('stop-color', colors.secondary[1]);
+        }
+
+        function exportLogo() {
+            const svg = document.querySelector('.logo-svg');
+            const svgData = new XMLSerializer().serializeToString(svg);
+            const svgBlob = new Blob([svgData], {type: 'image/svg+xml;charset=utf-8'});
+            const svgUrl = URL.createObjectURL(svgBlob);
+            
+            const downloadLink = document.createElement('a');
+            downloadLink.href = svgUrl;
+            downloadLink.download = 'tech-startup-logo.svg';
+            document.body.appendChild(downloadLink);
+            downloadLink.click();
+            document.body.removeChild(downloadLink);
+            URL.revokeObjectURL(svgUrl);
+            
+            alert('Logo exported as SVG! You can also right-click and save the logo as PNG.');
+        }
+
+        // Add some interactive animations
+        const logo = document.querySelector('.logo');
+        logo.addEventListener('mouseenter', function() {
+            this.style.transform = 'scale(1.1) rotate(10deg)';
+        });
+        
+        logo.addEventListener('mouseleave', function() {
+            this.style.transform = 'scale(1) rotate(0deg)';
+        });
+    </script>
+</body>
+</html>
